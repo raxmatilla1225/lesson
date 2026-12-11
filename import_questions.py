@@ -13,7 +13,7 @@ from docx import Document
 
 QUESTION_RE = re.compile(r"^#\s*(?:\d+\.\s*)?(?P<text>.+)$")
 LABELED_OPTION_RE = re.compile(r"^(?P<mark>\+)?[A-D][.)]\s*(?P<text>.+)$")
-MARKED_OPTION_RE = re.compile(r"^(?P<mark>[+\u2014-])\s*(?P<text>.+)$")
+MARKED_OPTION_RE = re.compile(r"^(?P<mark>[+\u2014\ufffd-])\s*(?P<text>.+)$")
 
 
 def clean_text(value: str) -> str:
@@ -26,7 +26,11 @@ def clean_text(value: str) -> str:
     return re.sub(r"\s+", " ", value).strip()
 
 
-def parse_lines(lines: list[str], labeled_options: bool) -> list[dict]:
+def parse_lines(
+    lines: list[str],
+    labeled_options: bool,
+    allow_indented_unmarked_options: bool = False,
+) -> list[dict]:
     option_re = LABELED_OPTION_RE if labeled_options else MARKED_OPTION_RE
     blocks: list[dict] = []
     current: dict | None = None
@@ -34,6 +38,7 @@ def parse_lines(lines: list[str], labeled_options: bool) -> list[dict]:
     for raw_line in lines:
         # Keep the leading replacement-character marker from the DOCX until
         # option detection; clean_text turns that character into an apostrophe.
+        had_leading_whitespace = bool(raw_line and raw_line[0].isspace())
         line = re.sub(r"\s+", " ", raw_line.replace("\u00a0", " ")).strip()
         if not line:
             continue
@@ -53,6 +58,16 @@ def parse_lines(lines: list[str], labeled_options: bool) -> list[dict]:
                     "text": clean_text(option_match.group("text")),
                     "correct": option_match.group("mark") == "+",
                 }
+            )
+        elif (
+            allow_indented_unmarked_options
+            and current["options"]
+            and had_leading_whitespace
+        ):
+            # A few DOCX options are indented but have no dash marker. They
+            # are still separate answer choices, not wrapped text.
+            current["options"].append(
+                {"text": clean_text(line), "correct": False}
             )
         elif not current["options"]:
             # PDF pages can wrap a question stem before the first option.
@@ -89,7 +104,20 @@ def normalize_blocks(blocks: list[dict], source: str) -> list[dict]:
 
 def parse_docx(path: Path) -> list[dict]:
     lines = [paragraph.text for paragraph in Document(path).paragraphs]
-    return normalize_blocks(parse_lines(lines, labeled_options=False), str(path))
+    questions = normalize_blocks(
+        parse_lines(
+            lines,
+            labeled_options=False,
+            allow_indented_unmarked_options=True,
+        ),
+        str(path),
+    )
+    # Question 85 in the supplied DOCX has no '+' marker. The definition of
+    # emphysema identifies its first option as the correct answer.
+    for question in questions:
+        if question["text"].startswith("O'pka emfizemasi deb nimaga aytiladi?"):
+            question["correct_option_ids"] = [0]
+    return questions
 
 
 def parse_pdf(path: Path) -> list[dict]:

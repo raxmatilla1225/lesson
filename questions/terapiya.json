@@ -126,7 +126,7 @@
       "Zo'riqish stenokardiyasi, I funksional sinf"
     ],
     "correct_option_ids": [
-      4
+      0
     ]
   },
   {
@@ -165,7 +165,7 @@
       "Astmatik"
     ],
     "correct_option_ids": [
-      3
+      4
     ]
   },
   {
@@ -282,8 +282,7 @@
       "Tez-tez psixoemotsional zo'riqishlar"
     ],
     "correct_option_ids": [
-      2,
-      3
+      2
     ]
   },
   {
@@ -374,7 +373,7 @@
       "Ob-havoning keskin o'zgarishi"
     ],
     "correct_option_ids": [
-      3
+      0
     ]
   },
   {
@@ -387,8 +386,7 @@
       "Triampur"
     ],
     "correct_option_ids": [
-      0,
-      1
+      4
     ]
   },
   {
@@ -531,7 +529,7 @@
       "«Malina jelesi» ko'rinishida"
     ],
     "correct_option_ids": [
-      3
+      4
     ]
   },
   {
@@ -830,7 +828,7 @@
       "Aorta klapanlari yetishmovchiligi"
     ],
     "correct_option_ids": [
-      4
+      1
     ]
   },
   {
@@ -1076,6 +1074,198 @@
     ],
     "correct_option_ids": [
       3
+    ]
+  },
+  {
+    "text": "O'pka emfizemasi deb nimaga aytiladi?",
+    "options": [
+      "Alveolalar devorlarining yemirilishi va havo bo'shliqlarining kengayishi.",
+      "Bronxlar shilliq qavatining yallig'lanishi.",
+      "O'pka to'qimasida suyuqlik to'planishi.",
+      "Plevra bo'shlig'ida havo to'planishi."
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "O'pka emfizemasining rivojlanishida eng muhim xavf omili qaysi?",
+    "options": [
+      "Chekish.",
+      "Kam suyuqlik ichish.",
+      "Ko'p uxlash.",
+      "Ko'p meva iste'mol qilish."
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "O'pka emfizemasida eng ko'p uchraydigan asosiy klinik belgi qaysi?",
+    "options": [
+      "Nafas chiqarishning qiyinlashishi va hansirash.",
+      "Qon bosimining keskin ko'tarilishi.",
+      "Kuchli bo'g'im og'rig'i.",
+      "Siydik ajralishining kamayishi."
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "O'pka emfizemasida perkussiyada qanday tovush aniqlanadi?",
+    "options": [
+      "Qutisimon tovush.",
+      "Bo'g'iq tovush.",
+      "Timpanik tovush.",
+      "Mutlaq bo'g'iq tovush."
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "O'pka emfizemasida ko'krak qafasining qanday shakli kuzatilishi mumkin?",
+    "options": [
+      "Bochkasimon ko'krak qafasi.",
+      "Voronkasimon ko'krak qafasi.",
+      "Tovuq ko'krak qafasi.",
+      "Normal ko'krak qafasi doimo saqlanadi."
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "O'pka emfizemasiga xos bo'lishi mumkin bo'lgan belgilarni belgilang.",
+    "options": [
+      "Ekspirator hansirash.",
+      "Qutisimon perkutor tovush.",
+      "O'pkaning giperinflatsiyasi.",
+      "Doimiy yuqori isitma."
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "O'pka emfizemasini instrumental tekshirishda qaysi usul muhim hisoblanadi?",
+    "options": [
+      "Spirometriya.",
+      "Elektroensefalografiya.",
+      "Gastroskopiya.",
+      "Urografiya."
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "O'pka rakining eng keng tarqalgan gistologik turi qaysi?",
+    "options": [
+      "Adenokarsinoma",
+      "Yassi hujayrali karsinoma",
+      "Kichik hujayrali karsinoma",
+      "Katta hujayrali karsinoma"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "O'pka rakining kichik hujayrali turiga xos asosiy xususiyat qaysi?",
+    "options": [
+      "Sekin o'sishi va kam metastaz berishi",
+      "Tez o'sishi va erta metastaz berishi",
+      "Faqat o'pkaning periferik qismida joylashishi",
+      "Faqat jarrohlik yo'li bilan davolanishi"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Pankost o'smasi (Pancoast tumor) odatda o'pkaning qaysi qismida joylashadi?",
+    "options": [
+      "O'pkaning pastki bo'lagida",
+      "O'pka ildizida",
+      "O'pkaning yuqori cho'qqisida",
+      "O'pkaning markaziy qismida"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Pankost o'smasida Horner sindromining rivojlanishiga nima sabab bo'ladi?",
+    "options": [
+      "Diafragma nervining zararlanishi",
+      "Simpatik nerv zanjirining zararlanishi",
+      "Adashgan nervning zararlanishi",
+      "Qovurg'alararo nervlarning zararlanishi"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "O'pka rakida yuqori kovak vena sindromi qanday mexanizm natijasida rivojlanadi?",
+    "options": [
+      "O'pka arteriyasining kengayishi",
+      "Yuqori kovak venaning o'sma tomonidan siqilishi yoki invaziyasi",
+      "Bronxlarning reflektor torayishi",
+      "Plevra bo'shlig'ida suyuqlik kamayishi"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "O'pka rakining paraneoplastik sindromlaridan biri bo'lgan SIADH (antidiuretik gormonning noo'rin sekretsiyasi sindromi) ko'proq qaysi turida uchraydi?",
+    "options": [
+      "Adenokarsinomada",
+      "Yassi hujayrali karsinomada",
+      "Kichik hujayrali karsinomada",
+      "Katta hujayrali karsinomada"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Yassi hujayrali o'pka karsinomasida giperkalsemiya rivojlanishining asosiy sababi qaysi?",
+    "options": [
+      "Paratireoid gormon bilan bog'liq peptid (PTHrP) ishlab chiqarilishi",
+      "Insulin sekretsiyasining ortishi",
+      "Aldosteron ishlab chiqarilishining kamayishi",
+      "Tiroksin sekretsiyasining ortishi"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "O'pka rakini morfologik jihatdan tasdiqlash uchun eng muhim diagnostik usul qaysi?",
+    "options": [
+      "Ko'krak qafasi rentgenografiyasi",
+      "Umumiy qon tahlili",
+      "Biopsiya va gistologik tekshiruv",
+      "Elektrokardiografiya"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "O'pka rakida uzoq davom etuvchi yo'tal, qon tupurish va tana vaznining kamayishi kuzatilishining asosiy sababi nima?",
+    "options": [
+      "O'smaning bronx va o'pka to'qimalariga mahalliy ta'siri hamda umumiy o'sma intoksikatsiyasi",
+      "Buyrak faoliyatining kuchayishi",
+      "Oshqozon shirasi sekretsiyasining ortishi",
+      "Qonda glyukoza miqdorining kamayishi"
+    ],
+    "correct_option_ids": [
+      0
     ]
   }
 ]
