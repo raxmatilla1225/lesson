@@ -1,0 +1,1235 @@
+[
+  {
+    "text": "Skelet mushak tolasi maksimal qisqarganda sarkomerning qaysi qismi uzunligi o'zgarmaydi?",
+    "options": [
+      "I-disk",
+      "H-zona",
+      "A-disk",
+      "Z-chiziqlar oralig'i"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Qo'shni kardiomiotsitlar orasida qo'zg'alishni bevosita o'tkazuvchi tuzilma qaysi?",
+    "options": [
+      "Neksus",
+      "Desmosoma",
+      "Yopishuvchi tasma",
+      "Yarim desmosoma"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Skelet mushak to'qimasi regeneratsiyasining asosiy kambial manbai qaysi?",
+    "options": [
+      "Miofibroblastlar",
+      "Peritsitlar",
+      "Mioepitelial hujayralar",
+      "Miosatellitotsitlar"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Qorincha kardiomiotsitlarida T-naychalar asosan qaysi sathda joylashadi?",
+    "options": [
+      "M-chiziq",
+      "Z-chiziq",
+      "H-zona",
+      "A-diskning markazi"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Neyronning qaysi qismida Nissl moddasi uchramaydi?",
+    "options": [
+      "Perikarion",
+      "Akson tepachasi",
+      "Yirik dendrit asosi",
+      "Yadro atrofidagi sitoplazma"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Markaziy nerv sistemasida mielin pardani qaysi hujayra hosil qiladi?",
+    "options": [
+      "Shvann hujayrasi",
+      "Protoplazmatik astrotsit",
+      "Ependimotsit",
+      "Oligodendrotsit"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Qaysi glial hujayra mezodermadan kelib chiqqan va fagotsitoz qiladi?",
+    "options": [
+      "Mikrogliotsit",
+      "Tolali astrotsit",
+      "Oligodendrotsit",
+      "Tanitsit"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Saltator o'tkazishni ta'minlashda Ranvye bo'g'imining asosiy xususiyati nima?",
+    "options": [
+      "Mielin qatlamining eng qalinligi",
+      "Sinaptik pufakchalarning ko'pligi",
+      "Na⁺ kanallarining yuqori zichligi",
+      "Nissl moddasining to'planishi"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Kimyoviy sinapsda mediator ekzotsitozini bevosita boshlovchi omil qaysi?",
+    "options": [
+      "K⁺ ionining hujayraga kirishi",
+      "Cl⁻ ionining hujayradan chiqishi",
+      "Postsinaptik membrana giperpolyarizatsiyasi",
+      "Ca²⁺ ionining presinaptik qismga kirishi"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Neyrofibrillalarni yorug'lik mikroskopida aniqlash uchun qaysi usul qo'llanadi?",
+    "options": [
+      "Kumush tuzlari bilan impregnatsiya",
+      "Sudan III bilan bo'yash",
+      "Romanovskiy–Gimza usuli",
+      "PAS reaksiyasi"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "\"Kabel tipidagi\" nerv tolasi uchun qaysi belgi xos?",
+    "options": [
+      "Bitta aksonni ko'p qavatli mielin o'raydi",
+      "Bitta Shvann hujayrasiga bir nechta akson botib turadi",
+      "Ranvye bo'g'imlari muntazam takrorlanadi",
+      "Mielinni mikrogliya hosil qiladi"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Akson uchidan neyron tanasiga retrograd transportni qaysi motor oqsil bajaradi?",
+    "options": [
+      "Kinezin",
+      "Miozin II",
+      "Dinein",
+      "Tropomiozin"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Purkinye tolalari yurak devorining qayerida ko'proq joylashadi?",
+    "options": [
+      "Endokard ostida",
+      "Epikard mezoteliysi ustida",
+      "Perikard parietal varag'ida",
+      "Klapan tavaqalarining markazida"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Yurak klapanlarining tuzilishi to'g'ri ko'rsatilgan javobni toping.",
+    "options": [
+      "Mezoteliy bilan qoplangan miokard burmasi",
+      "Gialin tog'aydan iborat plastinka",
+      "Silliq mushakdan iborat adventitsiya burmasi",
+      "Endokard bilan qoplangan zich biriktiruvchi to'qimali plastinka"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Epikardning erkin yuzasi nima bilan qoplangan?",
+    "options": [
+      "Endoteliy",
+      "Ko'p qavatli yassi epiteliy",
+      "Mezoteliy",
+      "Kubsimon bezli epiteliy"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Aortaning o'rta pardasida qaysi tuzilma ustunlik qiladi?",
+    "options": [
+      "Bo'ylama silliq mushak tutamlari",
+      "Darchali elastik membranalar",
+      "Retikulyar to'r",
+      "Ko'ndalang-targ'il mushak tolalari"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Periferik qon oqimiga qarshilikni asosan qaysi tomirlar boshqaradi?",
+    "options": [
+      "Elastik tipdagi arteriyalar",
+      "Venulalar",
+      "Somatik kapillyarlar",
+      "Arteriolalar"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Qaysi a'zoda sinusoid tipdagi kapillyarlar xos hisoblanadi?",
+    "options": [
+      "Bosh miya po'stlog'i",
+      "Skelet mushagi",
+      "Qizil suyak ko'migi",
+      "O'pka alveolalari to'sig'i"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Vena klapanlari qaysi pardaning hosilasi?",
+    "options": [
+      "Ichki parda (intima)",
+      "O'rta parda (media)",
+      "Tashqi parda (adventitsiya)",
+      "Perivaskulyar yog' to'qimasi"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Limfa kapillyarini qon kapillyaridan ishonchli farqlovchi belgi qaysi?",
+    "options": [
+      "Peritsitlarning zich qavati",
+      "Langar filamentlari borligi va uzluksiz bazal membrananing yo'qligi",
+      "Fenestrali endoteliy va qalin bazal membrana",
+      "Devorida silliq mushak qavati borligi"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Gassal tanachalari qayerda joylashadi?",
+    "options": [
+      "Timusning mag'iz moddasida",
+      "Timusning po'stloq moddasida",
+      "Taloqning qizil pulpasida",
+      "Limfa tugunining mag'iz tizimchalarida"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Limfa tugunining timusga bog'liq (T) zonasi qaysi?",
+    "options": [
+      "Birlamchi follikulalar",
+      "Germinativ markaz",
+      "Mag'iz tizimchalari",
+      "Parakortikal zona"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Eritropoezda yadro qaysi hujayradan chiqarib tashlanadi?",
+    "options": [
+      "Proeritroblast",
+      "Oksifil normoblast",
+      "Bazofil eritroblast",
+      "Retikulotsit"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Taloqning periarterial limfoid qinida asosan qaysi hujayralar joylashadi?",
+    "options": [
+      "Plazmotsitlar",
+      "Megakariotsitlar",
+      "T-limfotsitlar",
+      "Eritroblastlar"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Keratogialin donachalari epidermisning qaysi qavati uchun xos?",
+    "options": [
+      "Donador qavat",
+      "Bazal qavat",
+      "Tikanli qavat",
+      "Muguz qavat"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Skelet mushak tolasi uchun to'g'ri bo'lgan ikkita belgini tanlang.",
+    "options": [
+      "Yadrolari ko'p bo'lib, sarkolemma ostida joylashadi",
+      "Hujayralari interkalyar disklar bilan bog'lanadi",
+      "Yagona yadrosi markazda yotadi",
+      "Qisqarishi somatik nerv sistemasi nazoratida E) T-naycha va bitta sisterna diada hosil qiladi"
+    ],
+    "correct_option_ids": [
+      0,
+      3
+    ]
+  },
+  {
+    "text": "Ishchi kardiomiotsitlarga xos ikkita belgini tanlang.",
+    "options": [
+      "Miosatellitotsitlar hisobiga to'liq regeneratsiyalanadi",
+      "Interkalyar disklar orqali bog'lanadi",
+      "Diadalar hosil qiladi",
+      "Yuzlab periferik yadrolarga ega E) Miofibrillalari bo'lmaydi"
+    ],
+    "correct_option_ids": [
+      1,
+      2
+    ]
+  },
+  {
+    "text": "Silliq mushak hujayrasining qisqarish apparatiga xos ikkita belgini tanlang.",
+    "options": [
+      "Ca²⁺ kalmodulin bilan bog'lanadi",
+      "Sarkomerlari Z-chiziqlar bilan chegaralanadi",
+      "T-naychalar tizimi yaxshi rivojlangan",
+      "Troponin asosiy Ca²⁺ retseptori hisoblanadi +E) Aktin filamentlari zich tanachalarga birikadi"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Neyron organellalari haqida ikkita to'g'ri fikrni tanlang.",
+    "options": [
+      "Nissl moddasi silliq endoplazmatik to'rdan iborat",
+      "Neyrofibrillalar kollagen tolalaridan tuzilgan",
+      "Nissl moddasi donador endoplazmatik to'r to'plamidir",
+      "Aksonda Nissl moddasi perikariondagidan ko'p +E) Neyrofibrillalar asosida neyrofilament va mikronaychalar yotadi"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Astrotsitlarning ikkita vazifasini tanlang.",
+    "options": [
+      "MNSda mielin hosil qilish",
+      "Gematoensefalik to'siq shakllanishida qatnashish",
+      "Orqa miya kanalini qoplash",
+      "Hujayralararo muhitda K⁺ muvozanatini saqlash E) Periferik aksonlarni mielinlash"
+    ],
+    "correct_option_ids": [
+      1,
+      3
+    ]
+  },
+  {
+    "text": "Periferik nerv sistemasi gliasiga kiruvchi ikkita hujayrani tanlang.",
+    "options": [
+      "Neyrolemmotsit (Shvann hujayrasi)",
+      "Oligodendrotsit",
+      "Satellit (mantiya) gliotsit",
+      "Ependimotsit E) Mikrogliotsit"
+    ],
+    "correct_option_ids": [
+      0,
+      3
+    ]
+  },
+  {
+    "text": "Kimyoviy sinapsga xos ikkita belgini tanlang.",
+    "options": [
+      "Membranalar neksuslar bilan tutashadi",
+      "Sinaptik yoriq mavjud",
+      "Impuls odatda ikki tomonga o'tadi",
+      "Sinaptik kechikish kuzatilmaydi +E) Impuls bir tomonlama o'tadi"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Periferik mielinli nerv tolasiga xos ikkita belgini tanlang.",
+    "options": [
+      "Impuls saltator tarzda o'tadi",
+      "Bitta Shvann hujayrasi o'nlab aksonlarni mielinlaydi",
+      "Ranvye bo'g'imida mielin eng qalin bo'ladi",
+      "Mielinda Shmidt–Lanterman kertiklari uchraydi E) O'tkazish tezligi mielinsiz tolanikidan past"
+    ],
+    "correct_option_ids": [
+      0,
+      3
+    ]
+  },
+  {
+    "text": "Neyron turi va joylashuvi to'g'ri berilgan ikkita juftlikni tanlang.",
+    "options": [
+      "Multipolyar neyron – spinal gangliyning asosiy hujayrasi",
+      "Psevdounipolyar neyron – orqa miya oldingi shoxi",
+      "Psevdounipolyar neyron – spinal gangliy",
+      "Bipolyar neyron – ko'z to'r pardasi E) Bipolyar neyron – skelet mushagining motor neyroni"
+    ],
+    "correct_option_ids": [
+      2,
+      3
+    ]
+  },
+  {
+    "text": "Yurak devori haqida ikkita to'g'ri fikrni tanlang.",
+    "options": [
+      "Endokard qalin qon tomirli epidermisga ega",
+      "Miokard devorning eng qalin pardasi",
+      "Epikard endoteliy bilan qoplangan",
+      "Bo'lmachalar miokardi qorinchalarnikidan qalin +E) Epikard perikardning visseral varag'idir"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Atipik (o'tkazuvchi) kardiomiotsitlarning ishchi kardiomiotsitlardan ikki farqini tanlang.",
+    "options": [
+      "Sitoplazmada glikogen ko'p",
+      "Miofibrillalar kam va tartibsizroq",
+      "Miofibrillalar ancha zich",
+      "Qo'zg'alish hosil qila olmaydi E) Ko'ndalang-targ'illik ancha kuchli"
+    ],
+    "correct_option_ids": [
+      0,
+      1
+    ]
+  },
+  {
+    "text": "Elastik tipdagi ikkita tomirni tanlang.",
+    "options": [
+      "Bilak arteriyasi",
+      "Aorta",
+      "Buyrak arteriolasi",
+      "O'pka arteriyasi E) Son venasi"
+    ],
+    "correct_option_ids": [
+      1,
+      3
+    ]
+  },
+  {
+    "text": "Mushak tipidagi arteriyaga xos ikkita belgini tanlang.",
+    "options": [
+      "O'rta pardada 40–70 ta darchali membrana ustunlik qiladi",
+      "Intimada ko'plab klapanlar bor",
+      "Ichki elastik membrana yaqqol ko'rinadi",
+      "O'rta pardasi deyarli yo'q +E) O'rta pardada silliq miotsitlar ustunlik qiladi"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Fenestrali kapillyarlar xos bo'lgan ikkita joyni tanlang.",
+    "options": [
+      "Endokrin bezlar",
+      "Bosh miya",
+      "Ingichka ichak vorsinkalari",
+      "Skelet mushagi E) O'pka"
+    ],
+    "correct_option_ids": [
+      0,
+      2
+    ]
+  },
+  {
+    "text": "O'rta kalibrli venaning yondosh arteriyadan ikki farqini tanlang.",
+    "options": [
+      "O'rta pardasi qalinroq",
+      "Devori yupqaroq va ko'pincha puchaygan",
+      "Ichki elastik membranasi kuchliroq",
+      "Tashqi pardasi nisbatan yaxshi rivojlangan E) Bo'shlig'i torroq"
+    ],
+    "correct_option_ids": [
+      1,
+      3
+    ]
+  },
+  {
+    "text": "Mushaksiz (tolali) tipdagi ikki vena guruhini tanlang.",
+    "options": [
+      "Miya pardalari venalari",
+      "Son venasi",
+      "Pastki kovak vena",
+      "Yelka venasi +E) Ko'z to'r pardasi venalari"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Limfa kapillyarlariga xos ikkita belgini tanlang.",
+    "options": [
+      "Arteriolalardan boshlanadi",
+      "Devorida uzluksiz bazal membrana bor",
+      "To'qimada berk uchli bo'lib boshlanadi",
+      "Langar filamentlari bilan biriktiruvchi to'qimaga mahkamlanadi E) Diametri qon kapillyarinikidan doim kichik"
+    ],
+    "correct_option_ids": [
+      2,
+      3
+    ]
+  },
+  {
+    "text": "Markaziy qon yaratuvchi (limfoid) ikki a'zoni tanlang.",
+    "options": [
+      "Qizil suyak ko'migi",
+      "Taloq",
+      "Limfa tuguni",
+      "Timus E) Tanglay murtagi"
+    ],
+    "correct_option_ids": [
+      0,
+      3
+    ]
+  },
+  {
+    "text": "Limfa tugunining mag'iz moddasiga kiruvchi ikki tuzilmani tanlang.",
+    "options": [
+      "Limfoid follikulalar",
+      "Mag'iz tizimchalari",
+      "Mag'iz sinuslari",
+      "Gassal tanachalari E) Periarterial limfoid qin"
+    ],
+    "correct_option_ids": [
+      1,
+      2
+    ]
+  },
+  {
+    "text": "Taloqning oq pulpasiga kiruvchi ikki tuzilmani tanlang.",
+    "options": [
+      "Periarterial limfoid qin",
+      "Venoz sinuslar",
+      "Pulpa (Bilrot) tizimchalari",
+      "Trabekulyar venalar +E) Limfoid tugunchalar"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Qizil suyak ko'migiga xos ikkita belgini tanlang.",
+    "options": [
+      "Stromasi gialin tog'aydan iborat",
+      "Gassal tanachalari bor",
+      "Stromasi retikulyar to'qimadan tuzilgan",
+      "Faqat limfotsitlar hosil bo'ladi +E) Sinusoid kapillyarlarga boy"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Qon shaklli elementlari hosil bo'lishi haqida ikkita to'g'ri fikrni tanlang.",
+    "options": [
+      "Retikulotsit yirik yadroga ega",
+      "Retikulotsitda ribosoma qoldiqlari saqlanadi",
+      "Trombotsit mieloblastning bo'linishidan hosil bo'ladi",
+      "Megakariotsit poliploid yadroli hujayradir E) Eritroblast yetilgani sari bazofiliyasi kuchayadi"
+    ],
+    "correct_option_ids": [
+      1,
+      3
+    ]
+  },
+  {
+    "text": "Granulotsitopoez haqida ikkita to'g'ri fikrni tanlang.",
+    "options": [
+      "Spetsifik donachalar mielotsit bosqichida paydo bo'ladi",
+      "Segment yadroli granulotsit faol bo'linadi",
+      "Metamielotsit bo'linish qobiliyatini yo'qotgan",
+      "Mieloblast spetsifik donachalarga to'la bo'ladi E) Promielotsitda azurofil donachalar bo'lmaydi"
+    ],
+    "correct_option_ids": [
+      0,
+      2
+    ]
+  },
+  {
+    "text": "Epidermis hujayralari va ularning joylashuvi to'g'ri berilgan ikki javobni tanlang.",
+    "options": [
+      "Melanotsitlar – asosan muguz qavat",
+      "Melanotsitlar – bazal qavat c) Langergans hujayralari – faqat derma to'rsimon qavati",
+      "Mitoz qiluvchi keratinotsitlar – yaltiroq qavat +E) Langergans hujayralari – asosan tikanli qavat"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Derma va teri hosilalari haqida ikkita to'g'ri fikrni tanlang.",
+    "options": [
+      "So'rg'ichsimon qavat g'ovak biriktiruvchi to'qimadan iborat",
+      "To'rsimon qavat ko'p qavatli epiteliydan iborat",
+      "Yog' bezlari merokrin tipda sekretsiya qiladi",
+      "Yog' bezlari golokrin tipda sekretsiya qiladi E) Kaft terisida soch va yog' bezlari juda ko'p"
+    ],
+    "correct_option_ids": [
+      0,
+      3
+    ]
+  },
+  {
+    "text": "Hujayra nazariyasiga \"har bir hujayra faqat hujayradan hosil bo'ladi\" degan muhim qoidani kim qo'shgan?",
+    "options": [
+      "R. Virxov",
+      "T. Shvann",
+      "M. Shleyden",
+      "L. Paster"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Hujayra yadrosini 1831-yilda o'simlik hujayralarida birinchi bo'lib tavsiflagan olim kim?",
+    "options": [
+      "R. Guk",
+      "A. van Levenguk",
+      "Ya. Purkine",
+      "R. Broun"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Operatsiya vaqtida tezkor gistologik tashxis qo'yish uchun odatda qanday kesmalar tayyorlanadi?",
+    "options": [
+      "Surtma preparatlar",
+      "Ultratomda tayyorlangan ultrayupqa kesmalar",
+      "Kriostatda tayyorlangan muzlatilgan kesmalar",
+      "Seloidin blokidan tayyorlangan kesmalar"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Suvsizlantirilgan to'qimani parafinga shimdirishdan oldin qaysi bosqich bajariladi?",
+    "options": [
+      "Bo'yash",
+      "Balzamga joylash",
+      "Kesmalarni buyum oynasiga yopishtirish",
+      "Shaffoflantirish (ksilol yoki xloroformda)"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Oddiy yorug'lik mikroskopiyasi uchun tayyorlanadigan parafin kesmalarning odatiy qalinligi qancha?",
+    "options": [
+      "5–7 mkm",
+      "50–70 nm",
+      "200–300 mkm",
+      "0,5–1 mm"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Eozin (kislotali bo'yoq) gematoksilin-eozin usulida qaysi tuzilmalarni pushti-qizil rangga bo'yaydi?",
+    "options": [
+      "Faqat yadrochani",
+      "Hujayra yadrosining xromatinini",
+      "Sitoplazmaning oksifil (atsidofil) qismlari va kollagen tolalarni",
+      "Ribosomalarga boy bazofil sitoplazmani"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "PAS-reaksiya yordamida preparatda asosan qaysi moddalar aniqlanadi?",
+    "options": [
+      "Glikogen va glikoproteinlar (polisaxaridli birikmalar)",
+      "DNK",
+      "Neytral yog'lar",
+      "Nukleoproteinlar"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Tirik, bo'yalmagan hujayralarni ularning tuzilmalarini sinish ko'rsatkichi farqiga ko'ra ko'rish imkonini beradigan usul qaysi?",
+    "options": [
+      "Transmission elektron mikroskopiya",
+      "Gistokimyoviy PAS-reaksiya",
+      "Fazali-kontrast mikroskopiya",
+      "Autoradiografiya"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Hujayra va to'qima sirtining hajmli (uch o'lchamli) relyefini o'rganish uchun qaysi usul qo'llaniladi?",
+    "options": [
+      "Skanerlovchi elektron mikroskopiya",
+      "Transmission elektron mikroskopiya",
+      "Fazali-kontrast mikroskopiya",
+      "Muzlatilgan kesma usuli"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Glikokaliks nimadan tashkil topgan?",
+    "options": [
+      "Hujayralararo kollagen tolalardan",
+      "Membrananing ichki yuzasidagi aktin tarmog'idan",
+      "Sitoplazma ichidagi glikogen donachalaridan",
+      "Plazmolemma tashqi yuzasidagi glikoprotein va glikolipidlarning uglevod komponentlaridan"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Hujayraning suyuqlik va unda erigan moddalarni mayda pufakchalar hosil qilib yutishi qanday ataladi?",
+    "options": [
+      "Ekzotsitoz",
+      "Oddiy diffuziya",
+      "Fagotsitoz",
+      "Pinotsitoz"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Quyidagi hujayralardan qaysi birida silliq endoplazmatik to'r ayniqsa kuchli rivojlangan?",
+    "options": [
+      "Plazmotsitlarda",
+      "Fibroblastlarda",
+      "Oqsil sekretsiyalovchi bez hujayralarida",
+      "Buyrak usti bezi po'stlog'ining steroid gormon ishlab chiqaruvchi hujayralarida"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Vodorod peroksidni parchalovchi katalaza fermenti qaysi organoidning belgisi (markeri) hisoblanadi?",
+    "options": [
+      "Lizosoma",
+      "Mitoxondriya",
+      "Golji kompleksi",
+      "Peroksisoma"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Mikronaychalar (mikrotubulalar) devori qaysi oqsildan quriladi?",
+    "options": [
+      "Tubulin",
+      "Vimentin",
+      "Aktin",
+      "Kollagen"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Interfaza yadrosida transkripsiyasi faol bo'lgan, och rangli xromatin qanday ataladi?",
+    "options": [
+      "Heteroxromatin",
+      "Euxromatin",
+      "Kondensatsiyalangan xromosoma",
+      "Jinsiy xromatin (Barr tanachasi)"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Yadroning tashqi membranasi qaysi organoid membranasi bilan bevosita uzluksiz bog'langan?",
+    "options": [
+      "Golji kompleksi",
+      "Silliq endoplazmatik to'r",
+      "Lizosoma",
+      "Donador endoplazmatik to'r"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Traxeya shilliq qavatini qaysi epiteliy qoplaydi?",
+    "options": [
+      "O'tuvchi epiteliy",
+      "Ko'p qatorli prizmatik kiprikli epiteliy",
+      "Ko'p qavatli yassi muguzlanuvchi epiteliy",
+      "Bir qavatli yassi epiteliy"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Epiteliy hujayralarini bazal membranaga mahkamlovchi birikma qaysi?",
+    "options": [
+      "Gemidesmosoma",
+      "Nexus (aloqa birikmasi)",
+      "Desmosoma",
+      "Zich (yopuvchi) birikma"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Odam eritrotsitlarining o'rtacha yashash davomiyligi taxminan qancha?",
+    "options": [
+      "120 kun",
+      "30 kun",
+      "1 yil",
+      "7 kun"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Perifer qonning leykotsitar formulasida eng ko'p uchraydigan leykotsitlar qaysilar?",
+    "options": [
+      "Monotsitlar",
+      "Bazofillar",
+      "Segment yadroli neytrofillar",
+      "Eozinofillar"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Biriktiruvchi to'qimada heparin va gistamin ajratib chiqaradigan hujayralar qaysilar?",
+    "options": [
+      "Makrofaglar",
+      "Fibroblastlar",
+      "Semiz (mast) hujayralar",
+      "Plazmotsitlar"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Quyidagi tog'aylardan qaysi birida perixondriy bo'lmaydi?",
+    "options": [
+      "Quloq suprasining tog'ayi",
+      "Traxeya tog'ayi",
+      "Qovurg'a tog'ayi",
+      "Bo'g'im (artikulyar) tog'ayi"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Osteonning (Havers sistemasining) markazida nima joylashgan?",
+    "options": [
+      "Osteoklastlar to'plami",
+      "Qon tomirlar va nervlar o'tuvchi Havers kanali",
+      "Suyak ko'migi bo'shlig'i",
+      "Kollagen tolalari bog'lami"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Silliq mushak hujayralarida Ca²⁺ ionlari qaysi oqsil bilan bog'lanib qisqarishni boshlab beradi?",
+    "options": [
+      "Titin",
+      "Tropomiozin",
+      "Kalmodulin",
+      "Troponin C"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Silliq mushak hujayralarida ko'ndalang-targ'illik bo'lmasligining asosiy sababi nima?",
+    "options": [
+      "Hujayralarda mitoxondriyalar bo'lmaydi",
+      "Hujayralar ko'p yadroli simplast shaklida bo'ladi",
+      "Hujayralarda aktin filamentlari umuman bo'lmaydi",
+      "Aktin va miozin filamentlari sarkomerlar hosil qilib tartibli joylashmagan"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "To'qimaning ta'rifiga mos keladigan tarkibiy qismlarni belgilang.",
+    "options": [
+      "Kelib chiqishi, tuzilishi va vazifasi bir xil hujayralar to'plami",
+      "Hujayralarning hayot faoliyati mahsuloti bo'lgan hujayralararo modda",
+      "Faqat bir xil shakldagi hujayralar, hujayralararo moddasiz",
+      "Turli to'qimalardan tashkil topgan va bir vazifa bajaruvchi tuzilma E) Faqat tolalardan iborat tuzilma"
+    ],
+    "correct_option_ids": [
+      0,
+      1
+    ]
+  },
+  {
+    "text": "Olimlar va ularning kashfiyotlari to'g'ri juftlangan javoblarni belgilang.",
+    "options": [
+      "R. Guk – mitoxondriyalar",
+      "R. Broun – hujayra yadrosi",
+      "K. Golji – ichki to'rsimon apparat (Golji kompleksi)",
+      "T. Shvann – gematoksilin bo'yog'ini taklif qilgan E) A. van Levenguk – hujayra nazariyasini yaratgan"
+    ],
+    "correct_option_ids": [
+      1,
+      2
+    ]
+  },
+  {
+    "text": "Kriostat (muzlatilgan kesma) usuli haqidagi to'g'ri fikrlarni belgilang.",
+    "options": [
+      "Spirtlarda bir necha kun suvsizlantirish talab etiladi",
+      "To'qima ksilolda shaffoflantirilishi shart",
+      "Kesmalar qalinligi 50–70 nm bo'ladi",
+      "To'qima parafinga quyilmay, muzlatilib kesiladi +E) Tezkor (intraoperatsion) tashxis qo'yishda qo'llaniladi"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Immersion obyektiv bilan ishlash qoidalarini belgilang.",
+    "options": [
+      "Makrovint bilan obyektiv preparatga tegquncha tushiriladi",
+      "Obyektiv ×8 kattalashtirish beradi",
+      "Moy o'rniga distillangan suv ishlatish majburiy",
+      "Obyektiv ×90 (×100) kattalashtirish beradi +E) Preparatga maxsus immersion moy tomiziladi"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Fiksatorlarning to'qimaga ta'sirini to'g'ri ifodalagan javoblarni belgilang.",
+    "options": [
+      "Oqsillarni koagulyatsiyalab, tuzilmani mustahkamlaydi",
+      "To'qimani suyuqlantiradi",
+      "Autoliz (o'z fermentlari ta'sirida parchalanish)ni to'xtatadi",
+      "Lizosoma fermentlarini faollashtiradi E) To'qimani bo'ktirib, hajmini keskin oshiradi"
+    ],
+    "correct_option_ids": [
+      0,
+      2
+    ]
+  },
+  {
+    "text": "Parafin kesmalarni gematoksilin-eozin bilan bo'yash jarayoniga oid to'g'ri amallarni belgilang.",
+    "options": [
+      "Bo'yash bosqichida kesma balzamga joylanadi",
+      "Bo'yashdan oldin kesmalar 100% spirtda quritiladi",
+      "Kesmalar kamayib boruvchi konsentratsiyali spirtlar orqali suvga o'tkaziladi",
+      "Bo'yashdan oldin parafin ksilolda eritib olinadi E) Kesmalar bo'yashdan oldin qayta parafinga quyiladi"
+    ],
+    "correct_option_ids": [
+      2,
+      3
+    ]
+  },
+  {
+    "text": "Bazofil (asosli bo'yoq bilan bo'yaluvchi) tuzilmalarni belgilang.",
+    "options": [
+      "Mushak hujayralarining sarkoplazmasi",
+      "Eritrotsitlar sitoplazmasi",
+      "Hujayra yadrosining xromatini",
+      "Ribosomalarga boy sitoplazma (donador endoplazmatik to'r sohalari) E) Kollagen tolalar"
+    ],
+    "correct_option_ids": [
+      2,
+      3
+    ]
+  },
+  {
+    "text": "Elektron mikroskopiyaga xos xususiyatlarni belgilang.",
+    "options": [
+      "Obyekt shisha linzalar yordamida fokuslanadi",
+      "Tirik hujayralarni vakuumsiz oddiy sharoitda kuzatishga imkon beradi",
+      "Ajrata olish chegarasi yorug'lik mikroskopiga nisbatan bir necha yuz marta yuqori",
+      "Yoritish manbai sifatida elektronlar oqimi ishlatiladi E) Ajrata olish chegarasi yorug'lik mikroskopidan past"
+    ],
+    "correct_option_ids": [
+      2,
+      3
+    ]
+  },
+  {
+    "text": "Immunogistokimyo va autoradiografiya haqidagi to'g'ri hukmlarni belgilang.",
+    "options": [
+      "Autoradiografiyada radioaktiv izotop bilan belgilangan moddaning to'qimada joylashuvi aniqlanadi",
+      "Ikkala usulda ham faqat tirik hujayralar o'rganiladi",
+      "Immunogistokimyo antitelalar yordamida kesmada ma'lum oqsilni aniqlaydi",
+      "Autoradiografiya to'qimani rentgen nurlari bilan yoritib o'rganadi E) Immunogistokimyo tirik organizmda elektr signallarini qayd etadi"
+    ],
+    "correct_option_ids": [
+      0,
+      2
+    ]
+  },
+  {
+    "text": "Plazmolemmadan maxsus tashuvchi oqsillarsiz, oddiy diffuziya yo'li bilan o'ta oladigan moddalarni belgilang.",
+    "options": [
+      "Albumin oqsili",
+      "Glukoza",
+      "Karbonat angidrid",
+      "Kislorod E) Natriy ioni"
+    ],
+    "correct_option_ids": [
+      2,
+      3
+    ]
+  },
+  {
+    "text": "Bir membrana bilan o'ralgan organoidlarni belgilang.",
+    "options": [
+      "Golji kompleksi",
+      "Lizosomalar",
+      "Hujayra markazi (sentriolalar)",
+      "Ribosomalar E) Mitoxondriyalar"
+    ],
+    "correct_option_ids": [
+      0,
+      1
+    ]
+  },
+  {
+    "text": "Osteoklastlarga xos xususiyatlarni belgilang.",
+    "options": [
+      "Suyak moddasini yemirib (rezorbsiya qilib) turadi",
+      "Suyak lakunalarida joylashgan, bitta yadroli yetuk hujayralar",
+      "Yirik, ko'p yadroli hujayralar",
+      "Faoliyati tugagach osteoblastlarga aylanadi E) Suyakning organik asosiy moddasini sintezlaydi"
+    ],
+    "correct_option_ids": [
+      0,
+      2
+    ]
+  },
+  {
+    "text": "Donador endoplazmatik to'r kuchli rivojlangan hujayralarni belgilang.",
+    "options": [
+      "Buyrak usti bezi po'stlog'ining steroid gormon ishlab chiquvchi hujayralari",
+      "Yetuk eritrotsitlar",
+      "Yetuk oq yog' hujayralari (adipotsitlar)",
+      "Kollagen sintezlovchi fibroblastlar +E) Plazmotsitlar"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Silliq mushak to'qimasiga xos belgilarni belgilang.",
+    "options": [
+      "Hujayrada tartibli joylashgan sarkomerlar mavjud",
+      "Hujayralar ko'p yadroli simplast hosil qiladi",
+      "Sitoplazmasida aktin filamentlari birikadigan zich tanachalar bo'ladi",
+      "Qisqarishi ixtiyorsiz bo'lib, vegetativ nerv tizimi tomonidan boshqariladi E) Qisqarishni troponin kompleksi boshqaradi"
+    ],
+    "correct_option_ids": [
+      2,
+      3
+    ]
+  },
+  {
+    "text": "Yadro g'ovaklari kompleksi orqali yadrodan sitoplazmaga chiqadigan moddalarni belgilang.",
+    "options": [
+      "Butun mitoxondriyalar",
+      "Gistonlar (sitoplazmadan yadroga kiradi)",
+      "Axborot RNK (mRNK)",
+      "Butun DNK molekulasi +E) Ribosoma subbirliklari"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Yadrochaga oid to'g'ri fikrlarni belgilang.",
+    "options": [
+      "Ribosoma subbirliklari yig'ilishi shu yerda boshlanadi",
+      "ATF sintezining asosiy markazi hisoblanadi",
+      "Yadrochada rRNK genlari joylashgan xromosoma sohalari bo'ladi",
+      "Mitoz profazasida eng kuchli rivojlanadi E) Alohida ikki membrana bilan o'ralgan organoid hisoblanadi"
+    ],
+    "correct_option_ids": [
+      0,
+      2
+    ]
+  },
+  {
+    "text": "Ko'p qavatli yassi muguzlanmaydigan epiteliy qoplaydigan joylarni belgilang.",
+    "options": [
+      "Shox pardaning (kornea) old yuzasi",
+      "Teri epidermisi",
+      "Ingichka ichak shilliq qavati",
+      "Oshqozon shilliq qavati +E) Qizilo'ngach shilliq qavati"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Epiteliy hujayralarini bir-biriga mexanik mahkamlovchi birikmalarni belgilang.",
+    "options": [
+      "Plazmodesma",
+      "Desmosoma",
+      "Yopishtiruvchi (adgeziv) belbog'",
+      "Nexus (aloqa birikmasi) E) Zich (yopuvchi) birikma"
+    ],
+    "correct_option_ids": [
+      1,
+      2
+    ]
+  },
+  {
+    "text": "Qon zardobi (serum) haqidagi to'g'ri hukmlarni belgilang.",
+    "options": [
+      "Antikoagulyant qo'shib olinadi",
+      "Tarkibida eritrotsitlar saqlanadi",
+      "Fibrinogen miqdori plazmadagidan ko'p bo'ladi",
+      "Fibrinogeni bo'lmaydi, chunki u qon ivishida sarflanadi +E) Qon ivib bo'lgandan keyin ajralib chiqadigan suyuqlikdir"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Yetuk odam eritrotsitiga xos xususiyatlarni belgilang.",
+    "options": [
+      "Energiyani asosan anaerob glikoliz yo'li bilan oladi",
+      "Mitoz yo'li bilan bo'linib ko'payadi",
+      "Mitoxondriyalarda oksidlanuvchi fosforlanish orqali ATF sintez qiladi",
+      "Yadro va organoidlari bo'lmaydi E) Oqsil sintezi faol kechadi"
+    ],
+    "correct_option_ids": [
+      0,
+      3
+    ]
+  },
+  {
+    "text": "Agranulotsitlarga (donasiz leykotsitlarga) kiradiganlarni belgilang. (2 ta javob)",
+    "options": [
+      "Limfotsitlar",
+      "Neytrofillar",
+      "Eozinofillar",
+      "Bazofillar +E) Monotsitlar"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Ichki muhit to'qimalariga xos umumiy belgilarni belgilang.",
+    "options": [
+      "Asosiy vazifasi qisqarish orqali harakat hosil qilish",
+      "Hujayralararo moddasi yaxshi rivojlangan (qonda suyuq plazma)",
+      "Mezenximadan rivojlanadi",
+      "Bazal membranada joylashgan qoplovchi qatlam hosil qiladi E) Hujayralari zich joylashgan, hujayralararo moddasi juda kam"
+    ],
+    "correct_option_ids": [
+      1,
+      2
+    ]
+  },
+  {
+    "text": "Zich shakllangan tolali biriktiruvchi to'qimaga kiradiganlarni belgilang.",
+    "options": [
+      "Gialin tog'ay",
+      "Paylar",
+      "Bog'lamlar",
+      "Ichak shilliq qavatining xususiy qatlami E) Qon tomirlar adventitsiyasi"
+    ],
+    "correct_option_ids": [
+      1,
+      2
+    ]
+  },
+  {
+    "text": "Maxsus xossali biriktiruvchi to'qimalarga kiradiganlarni belgilang.",
+    "options": [
+      "Gialin tog'ay",
+      "Yog' to'qimasi",
+      "Ko'ndalang-targ'il mushak to'qimasi",
+      "Retikulyar to'qima E) Suyak to'qimasi"
+    ],
+    "correct_option_ids": [
+      1,
+      3
+    ]
+  },
+  {
+    "text": "Elastik tog'ay topiladigan joylarni belgilang.",
+    "options": [
+      "Quloq suprasi",
+      "Bo'g'im tog'ayi",
+      "Traxeya tog'aylari",
+      "Hiqildoq usti tog'ayi (epiglottis) E) Qovurg'a tog'aylari"
+    ],
+    "correct_option_ids": [
+      0,
+      3
+    ]
+  }
+]

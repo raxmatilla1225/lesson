@@ -1,0 +1,1081 @@
+[
+  {
+    "text": "Sinus taxikardiyasiga xos EKG belgilarini ko'rsating:",
+    "options": [
+      "Yurak urish tezligi (YuUT) daqiqasiga 60 dan kam",
+      "YuUT daqiqasiga 80 dan ortiq",
+      "YuUT daqiqasiga 90 dan ortiq",
+      "R–R intervallari turlicha",
+      "P tishchasining yo'qligi"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Sinus taxikardiyasi sabablariga kirmaydi:",
+    "options": [
+      "Tana haroratining ko'tarilishi",
+      "Hayajonlanish",
+      "Anaprilin qabul qilish",
+      "Salbutamol qabul qilish",
+      "Atropin qabul qilish"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Sinus bradikardiyasiga xos bo'lmagan EKG belgisini ko'rsating:",
+    "options": [
+      "QRS kompleksi me'yorida",
+      "PQ intervali — 0,20 soniya",
+      "R–R intervallari bir xil",
+      "Qorincha kompleksining deformatsiyasi",
+      "YuUT daqiqasiga 60 dan kam"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Bo'lmachalar flutteriga xos EKG belgilarini ko'rsating:",
+    "options": [
+      "Normal P tishchasi",
+      "O'zgargan P tishchasi",
+      "Bo'lmachalarning F to'lqinlari mavjudligi",
+      "Qorincha kompleksining o'zgarishi",
+      "Patologik Q tishchasi"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Bo'lmachalar fibrillyatsiyasiga xos bo'lmagan EKG belgisini ko'rsating:",
+    "options": [
+      "P tishchasining mavjudligi",
+      "QRS komplekslarining turlicha bo'lishi",
+      "QRS komplekslarining o'zgarmas saqlanishi",
+      "f to'lqinlarining mavjudligi",
+      "ST segmentining izoelektrik chiziqda bo'lishi"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "I darajali AV-blokadaga xos belgi:",
+    "options": [
+      "QRS kompleksining vaqti-vaqti bilan tushib qolishi",
+      "P tishchasining yo'qligi",
+      "RR intervallarining notekisligi",
+      "PQ intervalining 0,20 soniyadan ortiq uzayishi",
+      "QRS kompleksining 0,12 soniyadan ortiq uzayishi"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Ateroskleroz eng ko'p joylashadigan sohani ko'rsating:",
+    "options": [
+      "Aorta va koronar tomirlar",
+      "Oyoq tomirlari",
+      "O'pka arteriyasi",
+      "Buyrak arteriyalari",
+      "Qo'l tomirlari"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Ateroskleroz xavfi guruhiga kirmaydigan omil:",
+    "options": [
+      "40 yoshdan kattalik",
+      "Erkak jins",
+      "Chekish",
+      "Yog'li ovqat iste'mol qilish",
+      "Jismoniy faollik"
+    ],
+    "correct_option_ids": [
+      4
+    ]
+  },
+  {
+    "text": "Yurak ishemik kasalligi (YIK) tasnifiga kirmaydi:",
+    "options": [
+      "To'satdan koronar o'lim",
+      "Miokardning elektr beqarorligi",
+      "Miokard infarkti",
+      "Infarktdan keyingi kardioskleroz",
+      "Stenokardiya"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Qaysi stenokardiya «nostabil» stenokardiyaga kirmaydi?",
+    "options": [
+      "Birinchi marta yuzaga kelgan stenokardiya",
+      "Zo'riqish stenokardiyasi, II funksional sinf",
+      "Zo'riqish stenokardiyasi, III funksional sinf",
+      "Zo'riqish stenokardiyasi, IV funksional sinf",
+      "Zo'riqish stenokardiyasi, I funksional sinf"
+    ],
+    "correct_option_ids": [
+      4
+    ]
+  },
+  {
+    "text": "Prinsmetal stenokardiyasiga xos bo'lmagan belgini ko'rsating:",
+    "options": [
+      "ST segmenti depressiyasining tez o'tib ketishi",
+      "Xuruj ko'proq ertalab kuzatilishi",
+      "ST segmenti ko'tarilishining tez o'tib ketishi",
+      "Jismoniy yuklamani yaxshi ko'tara olish",
+      "Bemorlarning 90 foizida koronar arteriyalarda yaqqol o'zgarishlar aniqlanmasligi"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Qaysi holatlarda shoshilinch gospitalizatsiya zarur?",
+    "options": [
+      "Zo'riqish stenokardiyasi, I funksional sinf",
+      "Zo'riqish stenokardiyasi, II funksional sinf",
+      "Progressiv stenokardiya",
+      "Zo'riqish stenokardiyasi, III funksional sinf",
+      "Infarktdan keyingi kardioskleroz belgilarisiz surunkali yurak yetishmovchiligi"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Miokard infarktining qaysi varianti mavjud emas?",
+    "options": [
+      "Aritmik",
+      "Og'riqsiz",
+      "Gastralgik",
+      "Ekstrasistolik",
+      "Astmatik"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Miokard infarkti uchun nima xos?",
+    "options": [
+      "Arterial bosimning keskin ko'tarilishi",
+      "Yuz terisining qizarishi",
+      "Nitroglitserinning ta'sir qilishi",
+      "To'sh ortida siquvchi og'riqlar",
+      "Analginning ta'sir qilishi"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Miokard infarktining asorati hisoblanmaydi:",
+    "options": [
+      "Mitral stenoz",
+      "Yurak anevrizmasi",
+      "Kardiogen shok",
+      "Yurak ritmining buzilishi",
+      "O'pka arteriyasi tromboemboliyasi"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Miokard infarkti bilan og'rigan bemorga qaysi bevosita antikoagulyantlar buyuriladi?",
+    "options": [
+      "Fenilin",
+      "Geparin",
+      "Sinkumar",
+      "Neokumarin",
+      "Klopidogrel"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Miokard infarktida qo'llaniladigan antiagregantlarni ko'rsating:",
+    "options": [
+      "Aspirin",
+      "Trental",
+      "Kurantil",
+      "Reopoliglyukin",
+      "Pentoksifillin"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Miokard infarktida og'riq qaysi preparat bilan bartaraf etiladi?",
+    "options": [
+      "Valokordin",
+      "Analgin",
+      "Promedol",
+      "No-shpa",
+      "Validol"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Miokard infarktida og'riqni bartaraf etish uchun nima qo'llanilmaydi?",
+    "options": [
+      "Promedol",
+      "Talamonal",
+      "Papaverin",
+      "Omnopon",
+      "Fentanil"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "O'pka arteriyasi tromboemboliyasi uchun nima xos?",
+    "options": [
+      "Qon tupurish, ko'krak qafasidagi og'riq",
+      "Nam yo'tal",
+      "Bronxospazm, hansirash",
+      "Tana haroratining ko'tarilishi",
+      "Tirishishlar va qon tupurish"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Miokard infarktining boshlang'ich davriga xos asoratlarni ko'rsating:",
+    "options": [
+      "Kichik qon aylanish doirasida surunkali yurak yetishmovchiligi",
+      "Katta qon aylanish doirasida surunkali yurak yetishmovchiligi",
+      "Dressler sindromi",
+      "Kardiogen shok",
+      "To'g'ri javob yo'q"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Gipertoniya xavf omillariga kirmaydi:",
+    "options": [
+      "Kamharakatlik",
+      "Irsiy moyillik",
+      "Tuz iste'molini cheklash",
+      "Jismoniy faollik",
+      "Tez-tez psixoemotsional zo'riqishlar"
+    ],
+    "correct_option_ids": [
+      2,
+      3
+    ]
+  },
+  {
+    "text": "Gipertoniya kasalligi patogenezida qaysi omillar ahamiyatga ega?",
+    "options": [
+      "Yurakdan qon haydalishining ortishi",
+      "Umumiy periferik qarshilikning ortishi",
+      "Miofibrillalarda kalsiy miqdorining ortishi",
+      "Simpatoadrenal tizimning faollashishi",
+      "Barchasi to'g'ri"
+    ],
+    "correct_option_ids": [
+      4
+    ]
+  },
+  {
+    "text": "Gipertoniyaning II bosqichiga xos bo'lmagan belgini tanlang:",
+    "options": [
+      "Rentgen tekshiruvida chap qorincha gipertrofiyasi",
+      "Anamnezda insult yoki miokard infarkti bo'lishi",
+      "EKGda chap qorincha gipertrofiyasi",
+      "Ko'z tubi tomirlarining angiopatiyasi",
+      "UZI tekshiruvida chap qorincha gipertrofiyasi"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Gipertoniyaning III bosqichi uchun nima xos?",
+    "options": [
+      "Yurak sohasidagi og'riq",
+      "Chap qorincha gipertrofiyasi",
+      "Anamnezda miokard infarkti bo'lishi",
+      "Gipertonik krizlar",
+      "Dori vositalari bilan korreksiya qilish zarurati"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Gipertoniyani qaysi kasalliklar bilan differensial tashxislash kerak?",
+    "options": [
+      "Tireotoksikoz",
+      "Barchasi to'g'ri",
+      "Gipertonik tipdagi neyrotsirkulyator distoniya",
+      "Surunkali glomerulonefrit",
+      "Surunkali pielonefrit"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Gipertoniyani davolashda qo'llanilmaydi:",
+    "options": [
+      "Nifedipin",
+      "Atenolol",
+      "Gipotiazid",
+      "Valsartan",
+      "Rabeprazol"
+    ],
+    "correct_option_ids": [
+      4
+    ]
+  },
+  {
+    "text": "Gipertoniyaning eng ko'p uchraydigan asoratlarini ko'rsating:",
+    "options": [
+      "Buyrak arteriyalari trombozi",
+      "Gipertonik krizlar",
+      "Bosh miya shishi",
+      "Birlamchi buyrak yetishmovchiligi",
+      "To'r pardaga qon quyilishi"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Gipertonik krizni keltirib chiqarmaydigan sababni ko'rsating:",
+    "options": [
+      "Aspirinni to'satdan bekor qilish",
+      "Klofelinni to'satdan bekor qilish",
+      "Stress",
+      "Kamharakatlik",
+      "Ob-havoning keskin o'zgarishi"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Gipertonik krizni davolashda qo'llanilmaydigan preparatlarni ko'rsating:",
+    "options": [
+      "Korинfar",
+      "Nifedipin",
+      "Natriy nitroprussid",
+      "Laziks",
+      "Triampur"
+    ],
+    "correct_option_ids": [
+      0,
+      1
+    ]
+  },
+  {
+    "text": "Gipertonik krizni bartaraf etishda qaysi diuretiklar qo'llaniladi?",
+    "options": [
+      "Uregit",
+      "Veroshpiron",
+      "Aldakton",
+      "Furosemid",
+      "Triamteren"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Miokarditning eng ko'p uchraydigan sababini ko'rsating:",
+    "options": [
+      "Gerpes virusi",
+      "Gripp virusi",
+      "Stafilokokk",
+      "Rikketsiyalar",
+      "Candida turkumiga mansub zamburug'lar"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Miokarditning asoratini ko'rsating:",
+    "options": [
+      "Kardiogen shok",
+      "Anemiya",
+      "Buyrak yetishmovchiligi",
+      "Ritm va o'tkazuvchanlik buzilishlari",
+      "Arterial gipertenziya"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Qaysi kasalliklar perikardit bilan asoratlanishi mumkin?",
+    "options": [
+      "Revmatizm, tizimli qizil yugurik (TQY)",
+      "Ezofagit, yara kasalligi",
+      "Pielonefrit, TQY",
+      "Neyrotsirkulyator distoniya, gipertonik kriz",
+      "Stenokardiya, revmatizm"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Ekssudativ perikarditni tashxislashda qaysi usul qo'llaniladi?",
+    "options": [
+      "Fonokardiografiya (FKG)",
+      "Barchasi to'g'ri",
+      "Koronarografiya",
+      "Elektroensefalografiya (EEG)",
+      "Exokardiografiya (ExoKG)"
+    ],
+    "correct_option_ids": [
+      4
+    ]
+  },
+  {
+    "text": "O'tkir perikarditning etiologik omillari:",
+    "options": [
+      "Asabiy zo'riqish, alimentar omillar",
+      "Oddiy jismoniy zo'riqish",
+      "Viruslar, bakteriyalar",
+      "Vegetativ asab tizimi buzilishi, stress",
+      "Kamharakatlik, semizlik"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Fibrinoz perikarditning xarakterli simptomi:",
+    "options": [
+      "Perikard ishqalanish shovqini",
+      "Bradikardiya",
+      "Arterial bosimning ko'tarilishi",
+      "Stenokardiyaga xos og'riq",
+      "Oyoqlarda shish"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Pnevmoniyaning asoratlariga quyidagilar kiradi:",
+    "options": [
+      "Yuqorida sanab o'tilganlarning barchasi",
+      "Sepsis",
+      "Infeksion-toksik shok",
+      "Plevrit",
+      "Astmatik komponent"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Krupoz pnevmoniyaning avj olish bosqichiga xos:",
+    "options": [
+      "O'pkaning zararlangan sohasi proyeksiyasida perkutor tovushning bo'g'iqlashishi",
+      "Ovoz titrashining susayishi",
+      "Nafas chiqarishning uzayishi",
+      "Perkutor tovushning pasayishi",
+      "Quruq xirillashlar"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Pnevmoniyani tashxislashning asosiy usullaridan biri:",
+    "options": [
+      "Umumiy qon tahlili",
+      "Revmatik sinamalar",
+      "Balg'am ekmasi",
+      "Ko'krak qafasi rentgenografiyasi",
+      "Tashqi nafas funksiyasini tekshirish"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Krupoz pnevmoniyada balg'am:",
+    "options": [
+      "Shilliqli",
+      "Shishasimon",
+      "Ko'p miqdorda yiringli",
+      "Zang rangida",
+      "«Malina jelesi» ko'rinishida"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Plevra bo'shlig'idagi gemorragik suyuqlik quyidagi holatga xos:",
+    "options": [
+      "Sil",
+      "Plevra empiyemasi",
+      "Pankreatit",
+      "Anasarka",
+      "O'pka o'smasi"
+    ],
+    "correct_option_ids": [
+      4
+    ]
+  },
+  {
+    "text": "Plevra bo'shlig'ida suyuqlik mavjudligi nimaga olib keladi?",
+    "options": [
+      "Ko'ks oralig'i a'zolarining sog'lom tomonga siljishiga",
+      "Nafas shovqinlarining kuchayishiga",
+      "Diafragmaning ko'tarilishiga",
+      "Tomirlar tasvirining kuchayishiga",
+      "Ko'ks oralig'i a'zolarining zararlangan tomonga siljishiga"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Ko'krak qafasi rentgenografiyasi suyuqlikni kamida qancha miqdorda aniqlash imkonini beradi?",
+    "options": [
+      "1 litr",
+      "800 ml",
+      "700 ml",
+      "500 ml",
+      "1,5 litr"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Plevral suyuqlik mavjud bo'lganda rentgenogrammada nima aniqlanadi?",
+    "options": [
+      "Aniq chegarali soya",
+      "O'pka ildizlarining kuchayishi",
+      "O'pkada dimlanish",
+      "Aniq chegaralari bo'lmagan soya",
+      "Soya chegarasining qiyshiq (pastga va ichkariga) joylashishi"
+    ],
+    "correct_option_ids": [
+      4
+    ]
+  },
+  {
+    "text": "Quruq plevritdagi og'riq:",
+    "options": [
+      "Chuqur nafas olganda kuchayadi",
+      "Doimiy, sanchuvchi",
+      "Yonboshlab yotganda kuchayadi",
+      "Sog'lom tomonga egilganda kamayadi",
+      "Pulsatsiyalanuvchi"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Plevral punksiya vaqtida:",
+    "options": [
+      "Bemorning ahvoli yaxshilanadi",
+      "Yuqorida sanab o'tilganlarning barchasi",
+      "Tekshirish uchun material olinadi",
+      "Ekssudat mavjudligi aniqlanadi",
+      "Tashxis tasdiqlanadi"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Nechiporenko usuli bo'yicha siydik tahlilida nima aniqlanadi?",
+    "options": [
+      "1 ml siydikdagi eritrotsitlar, leykotsitlar va silindrlar soni",
+      "Bir sutkalik siydikdagi eritrotsitlar, leykotsitlar va silindrlar soni",
+      "12 soatlik siydik porsiyasidagi eritrotsitlar, leykotsitlar va silindrlar soni",
+      "1 litr siydikdagi eritrotsitlar, leykotsitlar va silindrlar soni",
+      "8 soatlik siydik porsiyasidagi eritrotsitlar, leykotsitlar va limfotsitlar soni"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "II tip gipertonik krizda o'pka shishini bartaraf etish uchun tanlanadigan preparat:",
+    "options": [
+      "Adelfan",
+      "Spesikor",
+      "Yurak glikozidlari",
+      "Natriy nitroprussid",
+      "Finoptin"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Mitral stenoz uchun nima xos?",
+    "options": [
+      "Galop ritmi",
+      "Yurak cho'qqisida sistolik shovqin",
+      "Bedana ritmi",
+      "Aorta ustida II ton aksenti",
+      "Flint shovqini"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Miokard infarktida qaysi asorat o'lim xavfini eng ko'p oshiradi?",
+    "options": [
+      "O'pka shishi",
+      "Anevrizma",
+      "Paroksizmal bo'lmachalar fibrillyatsiyasi",
+      "To'liq AV-blokada",
+      "Kardiogen shok"
+    ],
+    "correct_option_ids": [
+      4
+    ]
+  },
+  {
+    "text": "To'satdan o'limning eng ko'p uchraydigan sababi:",
+    "options": [
+      "Ritm yetakchisining migratsiyasi",
+      "Qorinchalar fibrillyatsiyasi",
+      "Paroksizmal taxikardiyalar",
+      "Bo'lmachalar fibrillyatsiyasi paroksizmi",
+      "Sinus tuguni zaifligi"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Gipertoniya kasalligining II bosqichi uchun nima xos?",
+    "options": [
+      "Yurak asosining o'ng tomonida sistolik shovqin",
+      "Aorta ustida II ton aksenti",
+      "Yurak o'lchamlarining kichrayishi",
+      "III ton eshitilishi mumkin",
+      "Yurak chegaralarining chapga siljishi"
+    ],
+    "correct_option_ids": [
+      4
+    ]
+  },
+  {
+    "text": "Gipertoniya kasalligida o'pka shishining sababi:",
+    "options": [
+      "O'pka kapillyarlari o'tkazuvchanligining oshishi",
+      "Chap qorinchaning o'tkir yetishmovchiligi",
+      "Qonda oqsil miqdorining kamayishi",
+      "Natriy, xlor va suvning ushlanib qolishi",
+      "Aldosteron sekretsiyasining oshishi"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Yurak astmasi — bu:",
+    "options": [
+      "O'pkaning uzoq davom etuvchi kasalligi",
+      "Surunkali yurak yetishmovchiligi",
+      "Chap qorinchaning o'tkir yetishmovchiligi",
+      "O'ng qorinchaning o'tkir yetishmovchiligi",
+      "O'ng bo'lmacha yetishmovchiligi"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Gipertoniyada qaysi mahsulotni cheklash kerak?",
+    "options": [
+      "O'simlik yog'i",
+      "Osh tuzi",
+      "Ziravorlar",
+      "Suv",
+      "Yuqoridagilarning barchasi"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Gipertoniya kasalligining III bosqichi uchun nima xos?",
+    "options": [
+      "Chap qorincha gipertrofiyasi",
+      "O'ng qorincha gipertrofiyasi",
+      "Arterial bosimning doimiy yuqori bo'lishi",
+      "Nishon-a'zolar tomonidan asoratlar",
+      "O'ng bo'lmacha gipertrofiyasi"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "JSST tasnifiga ko'ra, gipertoniyaning II bosqichini I bosqichdan farqlovchi belgi:",
+    "options": [
+      "Arterial bosim ko'rsatkichlarining yuqoriroq bo'lishi",
+      "Asoratlarning mavjudligi",
+      "Davolash samarasizligi",
+      "Chap qorincha gipertrofiyasi",
+      "Yondosh kasalliklarning mavjudligi"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Gipertoniyaning III bosqichining asosiy belgisi:",
+    "options": [
+      "Bosimning doimiy ko'tarilishi va odatiy gipotenziv preparatlarning samarasizligi",
+      "Nishon-a'zolar — buyrak, yurak va bosh miyaning zararlanishi",
+      "Diastolik bosimning 115 mm sim. ust. gacha ko'tarilishi",
+      "Chap qorincha gipertrofiyasi",
+      "Tez-tez gipertonik krizlar"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Gipertoniya kasalligining I bosqichida bemorlarda qaysi shikoyat kuzatilmaydi?",
+    "options": [
+      "Uyquning yomonligi",
+      "Yurak urishining tezlashishi",
+      "Bosh og'rig'i",
+      "Tez charchash",
+      "Kechasi bo'g'ilish xurujlari"
+    ],
+    "correct_option_ids": [
+      4
+    ]
+  },
+  {
+    "text": "Gipertoniya kasalligining asoratlariga kirmaydi:",
+    "options": [
+      "Qon aylanishi yetishmovchiligi",
+      "Nafas yetishmovchiligi",
+      "O'tkir miokard infarkti",
+      "Gipertonik krizlar",
+      "Insultlar"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Chap qorincha yetishmovchiligining auskultativ belgisi hisoblanmaydi:",
+    "options": [
+      "Taxikardiya",
+      "Quruq hushtaksimon xirillashlar",
+      "Nam xirillashlar",
+      "Yurak tonlarining susayishi",
+      "Galop ritmi"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Gipertoniya kasalligining asoratlariga quyidagilar kiradi:",
+    "options": [
+      "Insultlar",
+      "Miokard infarkti",
+      "Gipertonik krizlar",
+      "Qon aylanishi yetishmovchiligi",
+      "Yuqoridagilarning barchasi"
+    ],
+    "correct_option_ids": [
+      4
+    ]
+  },
+  {
+    "text": "Quyidagi kasalliklardan qaysi biri ko'pincha arterial bosimning ko'tarilishi bilan kechmaydi?",
+    "options": [
+      "Feoxromotsitoma",
+      "Miksedema",
+      "Konn sindromi",
+      "Aorta koarktatsiyasi",
+      "Aorta klapanlari yetishmovchiligi"
+    ],
+    "correct_option_ids": [
+      4
+    ]
+  },
+  {
+    "text": "Quyidagi preparatlardan qaysi biri periferik vazodilatator hisoblanadi?",
+    "options": [
+      "Propranolol",
+      "Etatsizin",
+      "Apressin",
+      "Izobarin",
+      "Arfonad"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Gipertoniya kasalligining I bosqichi uchun xos:",
+    "options": [
+      "Retinopatiya",
+      "Funksional o'zgarishlar",
+      "Chap qorincha gipertrofiyasi",
+      "Miya qon aylanishining o'tkir buzilishi",
+      "Proteinuriya, silindruriya"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Bronxial astmaning allergik shakli quyidagi reaksiyalar bilan tavsiflanadi:",
+    "options": [
+      "Immun komplekslar orqali shikastlanish",
+      "Sitotoksik turdagi reaksiya",
+      "Reagin turidagi reaksiya",
+      "Sekin rivojlanuvchi allergiya",
+      "Allergik reaksiyalarning barcha turlari"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Bronxial astmani davolash uchun asosiy preparatlar:",
+    "options": [
+      "Ingalyatsion glyukokortikosteroid preparatlar",
+      "Metilksantin hosilalari",
+      "Fenoterol",
+      "Anaprilin"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Bronxial giperreaktivlik — bu:",
+    "options": [
+      "Nafas yo'llari, o'pka va ko'krak qafasining havo oqimiga umumiy qarshiligi",
+      "Kislorodning alveolyar gazdan qonga o'tishi",
+      "Nospetsifik ta'sirlovchilarga javoban bronxlarning haddan tashqari kuchli torayishi",
+      "Maxsus o'lchov kamerasi yordamida ko'krak ichi gaz hajmini aniqlash"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Bronxial astmaning 2-bosqich terapiyasiga muqobil variant sifatida tavsiya etiladi:",
+    "options": [
+      "Qisqa ta'sir qiluvchi β2-adrenomimetiklar",
+      "Leykotrien retseptorlari antagonistlari",
+      "Ingalyatsion kortikosteroidlar",
+      "Aminofillin"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Bronxial astmani davolashda dori vositasini yuborishning qaysi usuli afzal?",
+    "options": [
+      "Ingalyatsion",
+      "Vena ichiga",
+      "Teri ostiga",
+      "Enteral"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Aspirinni ko'tara olmaslik bilan bog'liq bronxial astma asosida nima yotadi?",
+    "options": [
+      "Adrenergik nomutanosiblik",
+      "Virusli infeksiya",
+      "Prostaglandinlar almashinuvining buzilishi",
+      "Atopiya",
+      "Autoimmun mexanizm"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Bronxial astma patogenezida qaysi immunoglobulin ahamiyatga ega?",
+    "options": [
+      "IgM",
+      "IgE",
+      "IgA",
+      "IgG"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Bronxial obstruksiya sindromi uchun eng xarakterli auskultativ belgilar:",
+    "options": [
+      "Nafas chiqarishning uzayishi, majburiy nafas chiqarishda hushtaksimon xirillashlarning paydo bo'lishi yoki kuchayishi",
+      "Vezikulyar nafasning susayishi",
+      "Bronxial nafas va krepitatsiya",
+      "Vezikulobronxial nafas va nam xirillashlar"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "«Allergik bronxial astma» tashxisini aniqlashtirish uchun nimani aniqlash kerak?",
+    "options": [
+      "Maxsus IgE",
+      "Qon zardobining umumiy antioksidant faolligi",
+      "Neytrofil elastazasi",
+      "T-hujayraviy immunitet ko'rsatkichlari"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Ventilyatsiya funksiyasi buzilishlarini aniqlash, ularning turini belgilash va yuqori nafas yo'llari obstruksiyasini tashxislash imkonini beruvchi usul:",
+    "options": [
+      "Impulsli ossillometriya",
+      "Spirometriya",
+      "O'pkaning maksimal ixtiyoriy ventilyatsiyasi",
+      "Bodipletizmografiya"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Bronxial astmada bemorning asosiy shikoyati:",
+    "options": [
+      "Yiringli balg'am bilan yo'tal",
+      "Qon tupurish",
+      "Ekspirator bo'g'ilish xuruji",
+      "Ko'krak qafasidagi og'riq"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Tizimli GKSni muntazam buyurish uchun ko'rsatma:",
+    "options": [
+      "O'rtacha og'irlikdagi bronxial astma",
+      "Yengil intermittirlovchi bronxial astma",
+      "Og'ir kechuvchi bronxial astma",
+      "Yengil persistirlovchi bronxial astma"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Kasbiy bronxial astma kechishiga ko'ra qanday bo'lishi mumkin?",
+    "options": [
+      "Surunkali",
+      "O'tkir",
+      "Kech rivojlanuvchi",
+      "Sust kechuvchi"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Omalizumab gen muhandisligi asosida yaratilgan biologik preparatining dozalash tartibi:",
+    "options": [
+      "3 mg/kg, 4 haftada 1 marta vena ichiga",
+      "30 mg har 4 haftada 3 marta inʼeksiya, keyin har 8 haftada",
+      "400 mg, keyin har 2 haftada 200 mg yoki 600 mg, keyin har 2 haftada 300 mg",
+      "75–600 mg, har 2 yoki 4 haftada 1 marta"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Bronxial obstruksiya sindromi qaysi kasallik uchun eng xarakterli?",
+    "options": [
+      "O'tkir plevrit",
+      "Pnevmoniya",
+      "Bronxial astma",
+      "O'pka abssessi"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Bronxial astmaning nechta endotipi mavjud?",
+    "options": [
+      "4",
+      "7",
+      "6",
+      "8"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Bronxial astmada target terapiya nimaga muvofiq tanlanadi?",
+    "options": [
+      "Fenotipga",
+      "Protipga",
+      "Endotipga",
+      "Genotipga"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Yengil intermittirlovchi kechishdagi bronxial astma terapiyasi:",
+    "options": [
+      "Uzoq ta'sir qiluvchi teofillinlarni doimiy qabul qilish",
+      "Glyukokortikosteroidlarni sxema bo'yicha og'iz orqali qabul qilish",
+      "Allergen bilan aloqa yoki jismoniy yuklamadan oldin natriy kromoglikat",
+      "Qisqa ta'sir qiluvchi ingalyatsion β2-agonistlarni zaruratga ko'ra qo'llash",
+      "Kuniga 200–500 mkg ingalyatsion kortikosteroidlar"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  }
+]

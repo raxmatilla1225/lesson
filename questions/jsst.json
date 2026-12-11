@@ -1,0 +1,1802 @@
+[
+  {
+    "text": "Ambulator yordam nima?",
+    "options": [
+      "Bemorni shifoxonaga yotqizib davolash",
+      "Bemorni yotqizmasdan poliklinika yoki oilaviy shifokorda ko'rsatiladigan yordam",
+      "Faqat tez tibbiy yordam",
+      "Faqat jarrohlik yordam"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "P = A x Kp + D + Pr formulasida Kp nimani bildiradi?",
+    "options": [
+      "1000 aholiga kasallanish",
+      "Dispanser tashriflari",
+      "Bitta kasallik bo'yicha tashriflarning takrorlanish koeffitsienti",
+      "Profilaktik tashriflar"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "A = 200, Kp = 3, D = 100, Pr = 50 bo'lsa, 1000 aholiga ambulator tashriflar soni qancha?",
+    "options": [
+      "750",
+      "650",
+      "850",
+      "350"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Statsionar yordamni rejalashtirishda R harfi nimani bildiradi?",
+    "options": [
+      "Yotoqning o'rtacha yillik bandligi",
+      "1000 aholiga yotoq aylanishi",
+      "Kasalxonaga yotqizilganlar ulushi",
+      "Bemorning yotoqda bo'lishining o'rtacha davomiyligi"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Bo'limda oyiga 600 ta muolaja bajariladi, bir hamshira oyiga 200 ta muolaja bajaradi. Nechta hamshira kerak?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Emlanishi kerak bo'lgan 500 bolaning 450 nafari emlandi. Emlash qamrovi qancha?",
+    "options": [
+      "80%",
+      "85%",
+      "90%",
+      "95%"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Hamshiraga 40 ta chaqaloq biriktirilgan, 30 tasiga patronaj tashrifi qilindi. Qamrov qancha?",
+    "options": [
+      "60%",
+      "70%",
+      "80%",
+      "75%"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Bir yotoq-kunining narxi 100 000 so'm, rejalashtirilgan hajm 500 yotoq-kun. Rejalashtirilgan xarajat qancha?",
+    "options": [
+      "50 mln so'm",
+      "5 mln so'm",
+      "500 mln so'm",
+      "15 mln so'm"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Tibbiyot tashkilotining samarali ishlash algoritmida birinchi bosqich qaysi?",
+    "options": [
+      "Maqsad va vazifalarni belgilash",
+      "Sog'liqni saqlash holati va prognozini o'rganish",
+      "Strategiyani ishlab chiqish",
+      "Missiyani bajarish"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Bo'limga bir oyda 1000 dona sarf materiali kerak, omborda 650 dona bor. Qo'shimcha ehtiyoj qancha?",
+    "options": [
+      "650",
+      "450",
+      "350",
+      "250"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Dinamik qator nima?",
+    "options": [
+      "Ko'rsatkichning vaqt davomida o'zgarishini ko'rsatuvchi qator",
+      "Faqat o'rtacha miqdorlar qatori",
+      "Bemorlarning jinsiy tarkibi",
+      "Faqat o'lim ko'rsatkichlari"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Momentli dinamik qatorga qaysi misol to'g'ri?",
+    "options": [
+      "Bir yil davomida kasallanganlar soni",
+      "Oy davomida tug'ilganlar soni",
+      "Yil davomida o'lganlar soni",
+      "1-yanvar holatiga shifoxonadagi bemorlar soni"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Interval dinamik qatorga qaysi misol to'g'ri?",
+    "options": [
+      "1-yanvar holatiga yotoqlar soni",
+      "Bir yil davomida kasallangan bemorlar soni",
+      "Ma'lum sanadagi aholi soni",
+      "Bugungi kundagi bemorlar soni"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "2023-yilda 1350, 2024-yilda 1500 bemor bo'lgan. Mutlaq o'sish qancha?",
+    "options": [
+      "100",
+      "50",
+      "150",
+      "200"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Shu ma'lumot bo'yicha o'sish sur'ati (T) qancha?",
+    "options": [
+      "111,1%",
+      "90%",
+      "11,1%",
+      "150%"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Qo'shimcha o'sish sur'ati formulasi qaysi?",
+    "options": [
+      "T + 100%",
+      "T x 100%",
+      "T / 100%",
+      "T - 100%"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Bazisli usulda nima qilinadi?",
+    "options": [
+      "Har bir yil oldingi yil bilan solishtiriladi",
+      "Har bir yil bitta boshlang'ich yil bilan solishtiriladi",
+      "Faqat oxirgi ikki yil solishtiriladi",
+      "Yillar o'rtacha qiymat bilan solishtiriladi"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Zanjirsimon usulda nima qilinadi?",
+    "options": [
+      "Har bir yil bitta bazaga bog'lanadi",
+      "Faqat birinchi yil hisobga olinadi",
+      "Har bir yil undan oldingi yil bilan solishtiriladi",
+      "Faqat eng katta qiymat olinadi"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "5 nafar bemorning davolanish muddati 5, 7, 8, 10, 10 kun. O'rtacha muddat qancha?",
+    "options": [
+      "8 kun",
+      "7 kun",
+      "10 kun",
+      "9 kun"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "5 kun — 2 bemor, 7 kun — 3 bemor, 10 kun — 5 bemor. Vaznli arifmetik o'rtacha qancha?",
+    "options": [
+      "7 kun",
+      "8 kun",
+      "9 kun",
+      "8,1 kun"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Inson huquqlari nima?",
+    "options": [
+      "Faqat davlat xizmatchilarining huquqlari",
+      "Faqat bemorlarning huquqlari",
+      "Insonning butun umri davomida unga hamrohlik qiladigan huquq va erkinliklar",
+      "Faqat voyaga yetganlarning huquqlari"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "\"Barcha bir xil darajada inson huquqlariga ega\" — bu qaysi xususiyat?",
+    "options": [
+      "Universallik",
+      "Bo'linmaslik",
+      "O'zaro bog'liqlik",
+      "Ajralmaslik"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "\"Ularni hech qachon tortib olish mumkin emas\" — bu qaysi xususiyat?",
+    "options": [
+      "Tenglik",
+      "Ajralmaslik",
+      "Kamsitmaslik",
+      "Universallik"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Etika nima?",
+    "options": [
+      "Faqat huquqiy normalar to'plami",
+      "Tibbiy asboblar haqidagi fan",
+      "Davolash usullari majmuasi",
+      "Shaxs va jamiyat hayotida axloqning o'rni, shakllanishi, me'yorlari va qoidalarini o'rganuvchi fan"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "\"Zarar qilma\" (Primum non nocere) tamoyili nimani anglatadi?",
+    "options": [
+      "Vrach bemorga zarar yetkazmasligi kerak",
+      "Vrach faqat dori yozishi kerak",
+      "Bemor vrachga zarar yetkazmasligi kerak",
+      "Vrach faqat tekshirishi kerak"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Vrach etikasidagi \"Adolat\" tamoyili nimani bildiradi?",
+    "options": [
+      "Faqat boy bemorlarga e'tibor berish",
+      "Faqat og'ir bemorlarni davolash",
+      "Barcha bemorlarga teng munosabatda bo'lish",
+      "Faqat tanishlarga yordam berish"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Kasbiy maxfiylik nimani anglatadi?",
+    "options": [
+      "Bemor haqida ma'lumotni hamma bilan bo'lishish",
+      "Bemor haqida olingan ma'lumotni oshkor qilmaslik",
+      "Bemorni davolashdan bosh tortish",
+      "Ma'lumotni faqat internetda e'lon qilish"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Tibbiyot deontologiyasining xalqaro kodeksini kim tasdiqlagan?",
+    "options": [
+      "Jahon sog'liqni saqlash tashkiloti",
+      "BMT Xavfsizlik Kengashi",
+      "Xalqaro Qizil Xoch",
+      "Xalqaro vrachlar jamiyati (1949, Jeneva)"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "\"O'zbekiston shifokori\" qasamyodi qaysi yildan qabul qilinadi?",
+    "options": [
+      "1996-yildan",
+      "1991-yildan",
+      "2001-yildan",
+      "1949-yildan"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "\"Axborot olish va tanlash huquqi\" bo'yicha vrach nima qilishi kerak?",
+    "options": [
+      "Faqat dori nomini aytishi",
+      "Bemorga hech narsa tushuntirmasligi",
+      "Bemorga davolash usullari haqida to'liq tushuntirish berishi",
+      "Faqat yaqinlariga ma'lumot berishi"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Jamoat sog'liqni saqlash fani nimani o'rganadi?",
+    "options": [
+      "Faqat jarrohlik usullarini",
+      "Aholi salomatligini va uni saqlash hamda mustahkamlash uchun ijtimoiy, tibbiy, tashkiliy choralarni",
+      "Faqat dori vositalarini",
+      "Faqat kasalliklar tarixini"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Tibbiyot statistikasi nimani o'rganadi?",
+    "options": [
+      "Dori ishlab chiqarishni",
+      "Shifoxona qurilishini",
+      "Faqat anatomiyani",
+      "Aholining salomatlik holatini raqamlar, jadval va grafiklar yordamida"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Quyidagilardan qaysi biri fanning maqsadlaridan biri?",
+    "options": [
+      "Sog'liqni saqlash tizimining huquqiy asoslarini o'rgatish",
+      "Dori ishlab chiqarishni o'rgatish",
+      "Jarrohlik amaliyotini o'tkazish",
+      "Faqat laboratoriya tahlillarini o'rgatish"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Fanning qaysi fan bilan bog'liqligi ko'rsatilmagan?",
+    "options": [
+      "Falsafa",
+      "Psixologiya",
+      "Kimyo",
+      "Klinik fanlar"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Falsafa va jamoat salomatligi fanining bog'liqligida falsafa nimani beradi?",
+    "options": [
+      "Amaliy asosni",
+      "Nazariy asosni",
+      "Moliyaviy asosni",
+      "Statistik hisobni"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Sog'liqni saqlash muassasalari nomenklaturasi nima?",
+    "options": [
+      "Dori vositalari ro'yxati",
+      "Kasalliklar xalqaro tasnifi",
+      "Tibbiy asboblar katalogi",
+      "Muassasalarni turlarga ajratish va tartibga solish tizimi"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Muassasalar nomenklaturasi nimaga xizmat qiladi?",
+    "options": [
+      "Aholiga tibbiy yordam ko'rsatish darajasini belgilaydi",
+      "Faqat dori narxini belgilaydi",
+      "Faqat shifokorlar maoshini belgilaydi",
+      "Faqat shifoxona rangini belgilaydi"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Sog'liqni saqlash boshqaruv organlarining asosiy vazifasi nima?",
+    "options": [
+      "Faqat dori sotish",
+      "Faqat statistika yig'ish",
+      "Sifatli va adolatli tibbiy xizmatni ta'minlash, profilaktika va sog'lom turmush tarzini rivojlantirish",
+      "Faqat kadrlar tayyorlash"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Tibbiyot statistikasi aholi salomatligini qanday vositalar yordamida o'rganadi?",
+    "options": [
+      "Faqat og'zaki suhbat orqali",
+      "Raqamlar, jadval va grafiklar orqali",
+      "Faqat rasm chizish orqali",
+      "Faqat taxmin qilish orqali"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Jamoat sog'liqni saqlash fanining vazifalariga qaysi biri kiradi?",
+    "options": [
+      "Faqat dori ishlab chiqarish",
+      "Faqat operatsiya qilish",
+      "Faqat statistik jadval chizish",
+      "Aholi salomatligiga ta'sir qiluvchi ijtimoiy omillarni o'rganish"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Tibbiyot huquqi nima?",
+    "options": [
+      "Diagnostika, davolash va profilaktika jarayonida bemorlar, tibbiyot xodimlari va muassasalar o'rtasidagi munosabatlarni tartibga soluvchi qoida va me'yorlar majmuasi",
+      "Faqat dori vositalari ro'yxati",
+      "Faqat shifokorlar maoshi haqidagi qoida",
+      "Faqat sud tartibi"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Konstitutsiyaning 48-moddasida nima kafolatlangan?",
+    "options": [
+      "Mulkdor bo'lish huquqi",
+      "Dam olish huquqi",
+      "Bilim olish huquqi",
+      "Har bir fuqaroning malakali tibbiy xizmatdan foydalanish huquqi"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Sog'liqni saqlash tizimini isloh qilish Davlat dasturi qaysi yillarga mo'ljallangan?",
+    "options": [
+      "1991–1995",
+      "1998–2005",
+      "2003–2007",
+      "2019–2025"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "2003-yil 26-fevraldagi Prezident Farmoni nimani belgiladi?",
+    "options": [
+      "Islohotning tugaganini",
+      "Islohotning birinchi bosqichi boshlanganini",
+      "Islohotning ikkinchi bosqichi boshlanganini",
+      "Islohot bekor qilinganini"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Farmonga ko'ra tajriba tariqasida dastlab qaysi respublika ixtisoslashtirilgan markazlari tashkil etilgan?",
+    "options": [
+      "Jarrohlik, urologiya, kardiologiya va ko'z mikroxirurgiyasi",
+      "Stomatologiya, dermatologiya, nevrologiya, pediatriya",
+      "Onkologiya, ftiziatriya, psixiatriya, narkologiya",
+      "Travmatologiya, endokrinologiya, otorinolaringologiya, akusherlik"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Sog'liqni saqlash tizimini isloh qilishni yanada chuqurlashtirish bo'yicha Prezident Farmoni qachon qabul qilingan?",
+    "options": [
+      "2003-yil 26-fevral",
+      "2020-yil 10-aprel",
+      "2021-yil 27-may",
+      "2007-yil 19-sentyabr"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "PF-6099 (18.11.2020) qaysi masalaga bag'ishlangan?",
+    "options": [
+      "Xalq tabobatini rivojlantirishga",
+      "Sog'lom turmush tarzini keng tatbiq etish va ommaviy sportni rivojlantirishga",
+      "Gematologiya va onkologiya xizmatiga",
+      "Qon donorligiga"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "2021-yil 27-maydagi PQ-5130-son Qaror qaysi xizmatni takomillashtirishga qaratilgan?",
+    "options": [
+      "Xalq tabobati",
+      "Sil kasalligidan himoya",
+      "Gematologiya va onkologiya xizmatlari",
+      "Radiatsion xavfsizlik"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Mamlakatdagi tibbiyotning uch bosqichli milliy modeli qaysi javobda to'g'ri keltirilgan?",
+    "options": [
+      "Birlamchi tibbiy-sanitariya, shoshilinch tez tibbiy yordam, ixtisoslashtirilgan tibbiy xizmat",
+      "Poliklinika, sanatoriy, dorixona",
+      "Statsionar, laboratoriya, reabilitatsiya",
+      "Oilaviy shifokor, dorixona, sug'urta"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Prezidentning sog'liqni saqlash xodimlari bilan ochiq muloqotiga tayyorgarlikda qancha murojaat va taklif kelib tushgan?",
+    "options": [
+      "5 mingdan ortiq",
+      "10 mingdan ortiq",
+      "15 mingdan ortiq",
+      "25 mingdan ortiq"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Chala tug'ish homiladorlikning nechanchi to'liq haftasi tugamasidan oldin yuz beradigan tug'ruq?",
+    "options": [
+      "28",
+      "32",
+      "37",
+      "40"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "JSST tasnifida \"o'ta chala\" tug'ilish qaysi muddatga to'g'ri keladi?",
+    "options": [
+      "28 haftadan 32 haftagacha",
+      "28 haftagacha",
+      "32 haftadan 37 haftagacha",
+      "37 haftadan 40 haftagacha"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "\"Juda chala\" tug'ilish qaysi muddatda yuz beradi?",
+    "options": [
+      "28 haftagacha",
+      "32 haftadan 37 haftagacha",
+      "37 haftadan keyin",
+      "28 haftadan 32 haftagacha"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "\"O'rtacha yoki kech chala\" tug'ilish qaysi muddatda yuz beradi?",
+    "options": [
+      "32 haftadan 37 haftagacha",
+      "28 haftagacha",
+      "28 haftadan 32 haftagacha",
+      "37 haftadan 42 haftagacha"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Quyidagilardan qaysi biri chala tug'ish xavf omiliga kiradi?",
+    "options": [
+      "Oldingi homiladorlikda chala tug'ruq bo'lganligi",
+      "Homiladorlikdan oldingi maslahat olish",
+      "Muntazam antenatal kuzatuv",
+      "To'g'ri ovqatlanish"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Egizak yoki ko'p homilali homiladorlik nima hisoblanadi?",
+    "options": [
+      "Sun'iy abort turi",
+      "Perinatal o'limning oldini olish usuli",
+      "Chala tug'ish xavf omillaridan biri",
+      "Neonatal davrning bosqichi"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Quyidagi kasalliklardan qaysilari chala tug'ish xavfini oshiradi?",
+    "options": [
+      "Faqat shamollash",
+      "Preeklampsiya, arterial gipertenziya, qandli diabet va ayrim surunkali kasalliklar",
+      "Faqat teri kasalliklari",
+      "Faqat ko'z kasalliklari"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Chala tug'ish xavfini oshiruvchi omil qaysi javobda to'g'ri ko'rsatilgan?",
+    "options": [
+      "Homiladorliklar oralig'ining uzoq bo'lishi",
+      "Muntazam prenatal kuzatuv",
+      "Sog'lom ovqatlanish",
+      "Homiladorliklar oralig'ining juda qisqa bo'lishi va prenatal kuzatuvning yetarli emasligi"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Xalqaro statistik ta'riflarda perinatal davr qachondan boshlanadi?",
+    "options": [
+      "Homiladorlikning 22 to'liq haftasidan",
+      "Homiladorlikning 12-haftasidan",
+      "Tug'ilgandan keyingi 28-kundan",
+      "Homiladorlikning 37-haftasidan"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Perinatal davr qachon yakunlanadi?",
+    "options": [
+      "Tug'ilgandan keyin 28 kun bilan",
+      "Tug'ilgandan keyin 1 yil bilan",
+      "Tug'ilgandan keyin 7 to'liq kun bilan",
+      "Tug'ilgandan keyin 3 kun bilan"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Perinatal o'lim nimalarning yig'indisi?",
+    "options": [
+      "Faqat o'lik tug'ilishlar soni",
+      "O'lik tug'ilishlar va hayotning dastlabki 7 kunida yuz bergan erta neonatal o'limlar",
+      "Faqat 28 kundan keyingi o'limlar",
+      "Faqat onalar o'limi"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "O'lik tug'ilish nima?",
+    "options": [
+      "Tug'ilgandan keyin 7 kunda vafot etish",
+      "Homilaning 10-haftada tushishi",
+      "Chaqaloqning 28-kunda vafot etishi",
+      "Tug'ruq vaqtida hayot belgilarisiz tug'ilish"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Erta neonatal o'lim nima?",
+    "options": [
+      "Tirik tug'ilgan chaqaloqning hayotining dastlabki 7 kunida vafot etishi",
+      "Tug'ruq vaqtida hayot belgilarisiz tug'ilish",
+      "Homilaning o'z-o'zidan tushishi",
+      "Chaqaloqning 28 kundan keyin vafot etishi"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Neonatal davr necha kungacha davom etadi?",
+    "options": [
+      "7 kun",
+      "14 kun",
+      "28 kun",
+      "60 kun"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Perinatal o'limni hisoblashda nimalar ko'rsatilishi kerak?",
+    "options": [
+      "Ota-onaning yoshi",
+      "Homiladorlik muddati va tug'ilish vazni bo'yicha qo'llaniladigan mezonlar",
+      "Faqat chaqaloq jinsi",
+      "Faqat tug'ruqxona nomi"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Quyidagilardan qaysi biri perinatal o'limga olib kelishi mumkin?",
+    "options": [
+      "Muntazam antenatal kuzatuv",
+      "Homiladorlikdan oldingi maslahat",
+      "Chaqaloqni ko'krak suti bilan boqish",
+      "Yo'ldosh faoliyatining buzilishi va homila o'sishining cheklanishi"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Perinatal o'limning oldini olish choralari qaysi javobda to'g'ri?",
+    "options": [
+      "Homiladorlikdan oldingi maslahat, surunkali kasalliklarni nazorat qilish, homiladorlikni erta aniqlash va muntazam antenatal kuzatuv",
+      "Homiladorlikni kech aniqlash",
+      "Malakali yordamga kech murojaat qilish",
+      "Antenatal kuzatuvdan voz kechish"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "O'z-o'zidan abort (spontan homila tushishi) nima?",
+    "options": [
+      "Homiladorlikni tibbiy yoki jarrohlik usulida to'xtatish",
+      "Chala tug'ish",
+      "Homiladorlikning o'z-o'zidan tugashi",
+      "Tug'ruqdan keyingi qon ketish"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Sun'iy abort nima?",
+    "options": [
+      "Homiladorlikning o'z-o'zidan tugashi",
+      "Homiladorlikni tibbiy yoki jarrohlik usuli bilan to'xtatish",
+      "Rivojlanishi to'xtagan homiladorlik",
+      "Chala tug'ish"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "To'liq abort qaysi holatni bildiradi?",
+    "options": [
+      "Homiladorlik mahsulotlarining bir qismi bachadonda qoladi",
+      "Embrion rivojlanishi to'xtagan, lekin bachadondan chiqmagan",
+      "Homiladorlik o'z-o'zidan davom etadi",
+      "Homiladorlik mahsulotlari bachadon bo'shlig'idan to'liq chiqqan"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "To'liq bo'lmagan abort qaysi holatni bildiradi?",
+    "options": [
+      "Bachadonda homiladorlik mahsulotlarining bir qismi qolishi mumkin bo'lgan holat",
+      "Homiladorlik mahsulotlari to'liq chiqqan holat",
+      "Homiladorlik muddatidan oldin tugagan tug'ruq",
+      "Homilaning o'lik tug'ilishi"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Rivojlanmay qolgan homiladorlik nima?",
+    "options": [
+      "Homiladorlikning o'z-o'zidan tugashi",
+      "Homiladorlikni jarrohlik usulida to'xtatish",
+      "Embrion yoki homila rivojlanishi to'xtagan, ammo bachadon bo'shlig'idan chiqmagan holat",
+      "Homiladorlik mahsulotlari to'liq chiqqan holat"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "O'z-o'zidan homila tushishining mumkin bo'lgan sabablaridan biri qaysi?",
+    "options": [
+      "Vitamin qabul qilish",
+      "Embriondagi xromosoma o'zgarishlari",
+      "Muntazam antenatal kuzatuv",
+      "Emlash taqvimiga rioya qilish"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Quyidagilardan qaysi biri o'z-o'zidan homila tushishining mumkin bo'lgan sababi hisoblanadi?",
+    "options": [
+      "Chaqaloqni emizish",
+      "Muntazam antenatal kuzatuv",
+      "Emlash",
+      "Tamaki, alkogol va ayrim zararli moddalar ta'siri"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Bolalar yaslisi qaysi yoshdagi bolalar uchun?",
+    "options": [
+      "0 yoshdan 1 yoshgacha",
+      "1 yoshdan 3 yoshgacha",
+      "3 yoshdan 7 yoshgacha",
+      "7 yoshdan 17 yoshgacha"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Bolalar bog'chasi qaysi yoshdagi bolalar uchun?",
+    "options": [
+      "0 yoshdan 1 yoshgacha",
+      "1 yoshdan 3 yoshgacha",
+      "3 yoshdan 7 yoshgacha",
+      "7 yoshdan 10 yoshgacha"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Go'daklar uyi kimlar uchun mo'ljallangan?",
+    "options": [
+      "0–3 yoshli ota-ona qaramog'idan mahrum, kasal yoki ijtimoiy muhtoj bolalar",
+      "7–17 yoshli maktab o'quvchilari",
+      "Faqat homilador ayollar",
+      "Faqat 5–7 yoshli bolalar"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "MTM tibbiy xizmati odatda kim bilan hamkorlikda olib boriladi?",
+    "options": [
+      "Faqat dorixona bilan",
+      "Shahar shifoxonasi reanimatsiyasi bilan",
+      "Faqat sanatoriy bilan",
+      "Bolalar poliklinikasi (oilaviy poliklinika) bilan"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "MTM tibbiy xodimlari tarkibi qaysi javobda to'g'ri?",
+    "options": [
+      "Faqat shifokor-jarroh",
+      "Shifokor-pediatr va hamshira (katta hamshira)",
+      "Faqat laborant",
+      "Faqat farmatsevt"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Izolyator nima?",
+    "options": [
+      "Dori-darmon saqlanadigan shkaf",
+      "Bolalar ovqatlanadigan xona",
+      "Kasallangan bolani vaqtincha ajratish xonasi",
+      "Jismoniy tarbiya zali"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Hamshiraning ertalabki qabul (filtr)dagi vazifasi nima?",
+    "options": [
+      "Har bir bolani ko'rish, tana haroratini o'lchash, tomoq va teri holatini tekshirish",
+      "Bolalarni o'qitish",
+      "Faqat menyu tuzish",
+      "Faqat emlash"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Filtrda kasallik belgilari aniqlangan bolalar nima qilinadi?",
+    "options": [
+      "Guruhga qabul qilinib kuzatiladi",
+      "Ovqatlanish xonasiga o'tkaziladi",
+      "Sayrga chiqariladi",
+      "Guruhga qabul qilinmaydi va izolyatorga o'tkaziladi"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Antropometriya nimani o'lchashni o'z ichiga oladi?",
+    "options": [
+      "Qon bosimi va pulsni",
+      "Bo'y, vazn va ko'krak qafasi aylanasini",
+      "Qon tahlilini",
+      "Rentgen tasvirini"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Adaptatsiya nima?",
+    "options": [
+      "Emlash jadvali",
+      "Ovqatlanish menyusi",
+      "Bolalarni muassasaning yangi sharoitiga moslashtirish",
+      "Dezinfeksiya usuli"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Moslashuv davrida bola muassasada dastlab qancha vaqt qoldiriladi?",
+    "options": [
+      "Butun kun",
+      "Qisqa vaqt",
+      "Tunda ham",
+      "Bir hafta to'liq"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Go'daklar uyida yangi tushgan bolalar qayerda kuzatiladi?",
+    "options": [
+      "Boshqa bolalar bilan bir guruhda",
+      "Oshxonada",
+      "Alohida (karantin) guruhda",
+      "Bosh shifokor xonasida"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "ATPM nima?",
+    "options": [
+      "Akusherlik–terapevtik–pediatrlik majmuasi",
+      "Aholi tibbiy-profilaktik markazi",
+      "Ambulator terapevtik poliklinika",
+      "Akusherlik-travmatologik markaz"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "ATPM tarkibiga qaysi bo'limlar kiradi?",
+    "options": [
+      "Faqat jarrohlik bo'limi",
+      "Faqat stomatologiya",
+      "Faqat reanimatsiya",
+      "Akusherlik-ginekologiya, terapevtik va pediatrik bo'limlar"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Bolalarga tibbiy yordamning \"profilaktik yo'nalish\" tamoyiliga ko'ra asosiy e'tibor nimaga qaratiladi?",
+    "options": [
+      "Faqat davolashga",
+      "Kasallikni davolashdan ko'ra uning oldini olishga",
+      "Faqat jarrohlikka",
+      "Faqat dori sotishga"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Uzluksizlik va izchillik\" tamoyili nimani anglatadi?",
+    "options": [
+      "Faqat poliklinikada davolashni",
+      "Bolani bir bo'g'inda qoldirishni",
+      "Poliklinika, statsionar va reabilitatsiya o'rtasida axborot almashinuvini, davolash to'xtab qolmasligini",
+      "Faqat ota-onalar bilan ishlashni"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "\"Bosqichlilik\" tamoyili nimani anglatadi?",
+    "options": [
+      "Yordam birlamchi, ikkilamchi va uchlamchi darajalarda holat murakkabligiga qarab ko'rsatiladi",
+      "Yordam faqat yangi tug'ilganlarga ko'rsatiladi",
+      "Yordam faqat uyda ko'rsatiladi",
+      "Yordam faqat pullik ko'rsatiladi"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "\"Oilaga yo'naltirilganlik\" tamoyiliga ko'ra ota-onalar kim hisoblanadi?",
+    "options": [
+      "Davolashga aralashmaydigan shaxslar",
+      "Qaror qabul qiluvchi yagona shaxslar",
+      "Hech narsa tushuntirilmaydigan shaxslar",
+      "Parvarish va davolash jarayonining to'laqonli ishtirokchisi"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Chaqaloqlik davri qancha vaqtni qamrab oladi?",
+    "options": [
+      "0–7 kun",
+      "0–28 kun",
+      "1–3 yosh",
+      "3–7 yosh"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Ko'krak yoshi qaysi davrni qamrab oladi?",
+    "options": [
+      "0–28 kun",
+      "1–3 yosh",
+      "28 kundan 1 yoshgacha",
+      "3–7 yosh"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Qaysi yosh davrida jarohat va zaharlanish xavfi yuqori bo'ladi?",
+    "options": [
+      "Erta bolalik (1–3 yosh)",
+      "Chaqaloqlik",
+      "Maktab yoshi",
+      "17 yoshdan keyin"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Maktabgacha yosh davrida qaysi kasalliklar ko'p uchraydi?",
+    "options": [
+      "Tug'ma nuqsonlar",
+      "Faqat qon kasalliklari",
+      "Faqat jarohatlar",
+      "O'tkir respirator kasalliklar"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Birlamchi tibbiy-sanitariya yordami qayerda ko'rsatiladi?",
+    "options": [
+      "Respublika ixtisoslashtirilgan markazlarida",
+      "Oilaviy poliklinikalar, qishloq vrachlik punktlari va oilaviy shifokor xizmati orqali",
+      "Faqat shahar bolalar shifoxonasida",
+      "Faqat ilmiy institutlarda"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Ikkilamchi (ixtisoslashtirilgan) yordam qayerda ko'rsatiladi?",
+    "options": [
+      "Oilaviy shifokor qabulida",
+      "Respublika markazlarida",
+      "Tuman va shahar bolalar shifoxonalari, ixtisoslashtirilgan bo'limlar va diagnostika markazlarida",
+      "Uyda patronaj orqali"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Uchlamchi (yuqori ixtisoslashtirilgan) yordam qayerda ko'rsatiladi?",
+    "options": [
+      "Respublika darajasidagi ixtisoslashtirilgan markazlarda",
+      "Qishloq vrachlik punktida",
+      "Bolalar bog'chasida",
+      "Uyda"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Bolalar poliklinikasi qaysi tamoyil asosida ishlaydi?",
+    "options": [
+      "Faqat navbat tamoyili",
+      "Tasodifiy tamoyil",
+      "Faqat pullik tamoyil",
+      "Hududiy-uchastka tamoyili"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Yangi tug'ilgan chaqaloqqa birinchi patronaj odatda qachon amalga oshiriladi?",
+    "options": [
+      "Tug'ilgandan 1 oy keyin",
+      "Tug'ruqxonadan chiqarilgandan keyingi dastlabki 1–3 kun ichida",
+      "6 oyligida",
+      "1 yoshida"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Birlamchi patronajda nimalar baholanadi?",
+    "options": [
+      "Faqat bolaning ismi",
+      "Faqat ota-onaning ish joyi",
+      "Bolaning umumiy holati, kindik qoldig'i, emizish va uyning sanitariya holati",
+      "Faqat vaksina narxi"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Sog'liq guruhlaridan I guruhga qaysi bolalar kiradi?",
+    "options": [
+      "Surunkali kasalliklari va funksional og'ishlari yo'q, rivojlanishi yoshiga mos sog'lom bolalar",
+      "Og'ir surunkali kasalligi bor bolalar",
+      "Tez-tez kasallanadigan xavf guruhidagi bolalar",
+      "Nogiron bolalar"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "II sog'liq guruhi qanday nomlanadi?",
+    "options": [
+      "Sog'lom bolalar",
+      "Kompensatsiya bosqichi",
+      "Subkompensatsiya",
+      "Xavf guruhi"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "V sog'liq guruhi qanday nomlanadi?",
+    "options": [
+      "Kompensatsiya",
+      "Dekompensatsiya",
+      "Sog'lom bolalar",
+      "Xavf guruhi"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Yangi tug'ilgan chaqaloqlarda skrining qaysi kasalliklarni aniqlash uchun o'tkaziladi?",
+    "options": [
+      "Gripp va angina",
+      "Karies",
+      "Fenilketonuriya va tug'ma gipotireoz",
+      "Qizamiq va qizilcha"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Vaksinalar sovuq zanjir bo'yicha odatda qaysi haroratda saqlanadi?",
+    "options": [
+      "+2…+8 °C",
+      "0…-10 °C",
+      "+15…+25 °C",
+      "+30…+35 °C"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Emlashdan keyin bola kamida qancha vaqt kuzatiladi?",
+    "options": [
+      "5 daqiqa",
+      "10 daqiqa",
+      "15 daqiqa",
+      "30 daqiqa"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Bolada shoshilinch holatda ABC tamoyili bo'yicha nimalar baholanadi?",
+    "options": [
+      "Faqat tana vazni",
+      "Hushyorlik, nafas yo'llari, nafas olish va qon aylanishi",
+      "Faqat ishtaha",
+      "Faqat uyqu davomiyligi"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Bolaning o'sishi, kasalliklari va kuzatuv natijalari qayd etiladigan asosiy hujjat qaysi?",
+    "options": [
+      "Emlash kartasi",
+      "Patronaj daftari",
+      "Bola rivojlanish tarixi",
+      "Qabul jurnali"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Shahar shifoxonasi nima?",
+    "options": [
+      "Shahar aholisiga statsionar tibbiy yordam ko'rsatadigan davolash-profilaktika muassasasi",
+      "Faqat dorixona",
+      "Faqat laboratoriya",
+      "Faqat sanitariya nazorati muassasasi"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Muassasaning umumiy faoliyati, tibbiy yordam sifati, resurslar va xavfsizlik uchun mas'ul rahbar kim?",
+    "options": [
+      "Palata hamshirasi",
+      "Katta hamshira",
+      "Kichik tibbiyot xodimi",
+      "Bosh shifokor"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Hamshiralik xizmatini tashkil etadigan, o'rta va kichik tibbiyot xodimlari ishini muvofiqlashtiradigan xodim kim?",
+    "options": [
+      "Palata hamshirasi",
+      "Bosh hamshira",
+      "Bo'lim mudiri",
+      "Navbatchi shifokor"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Bo'lim hamshiralarining ish jadvali, vazifalar taqsimoti, dori va sarf materiallari hisobini kim nazorat qiladi?",
+    "options": [
+      "Palata hamshirasi",
+      "Bosh shifokor",
+      "Katta hamshira",
+      "Sanitarka"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Bemorlarni kuzatadigan, tayinlovlarni bajaradigan, parvarish va hujjatlashtirishni olib boradigan xodim kim?",
+    "options": [
+      "Palata hamshirasi",
+      "Bosh shifokor",
+      "Davolash ishlari bo'yicha o'rinbosar",
+      "Xo'jalik xodimi"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Shifoxonaga kelgan bemor bilan birinchi aloqa nuqtasi qaysi bo'lim?",
+    "options": [
+      "Laboratoriya",
+      "Dorixona",
+      "Arxiv",
+      "Qabul bo'limi"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Hayot uchun xavfli holatlarda qabul bo'limida nima ustun turadi?",
+    "options": [
+      "Hujjatlarni rasmiylashtirish",
+      "Saralash va shoshilinch yordam",
+      "Ro'yxatga olish jurnalini to'ldirish",
+      "Bemorning yaqinlarini kutish"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Bemor shaxsini aniqlashda qanday tekshiruv tartibidan foydalanish maqsadga muvofiq?",
+    "options": [
+      "Faqat xona raqami bo'yicha",
+      "Faqat yaqinlarining so'zi bo'yicha",
+      "Kamida ikki identifikatorli tekshiruv",
+      "Hech qanday tekshiruvsiz"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Hayotiy ko'rsatkichlarga qaysilar kiradi?",
+    "options": [
+      "Tana harorati, puls, nafas soni, arterial bosim",
+      "Bo'y va vazn",
+      "Qon guruhi va rezus",
+      "Ko'z rangi va soch rangi"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Dori berishdan oldin hamshira nimalarni tekshiradi?",
+    "options": [
+      "Faqat narxini",
+      "Faqat qadoq rangini",
+      "Faqat ishlab chiqaruvchini",
+      "Bemor shaxsi, preparat, doza, yuborish yo'li va vaqtini"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Hamshiralik jarayonining ikkinchi bosqichi qaysi?",
+    "options": [
+      "Baholash",
+      "Hamshiralik muammolarini aniqlash",
+      "Rejalashtirish",
+      "Amalga oshirish"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Qo'lqop va qo'l gigiyenasi o'rtasidagi munosabat qaysi javobda to'g'ri?",
+    "options": [
+      "Qo'lqop qo'l gigiyenasining o'rnini to'liq bosadi",
+      "Qo'l gigiyenasi faqat qo'lqopsiz muolajada kerak",
+      "Qo'lqop qo'l gigiyenasining o'rnini bosmaydi",
+      "Qo'lqop kiyilsa qo'l gigiyenasi umuman kerak emas"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Igna va boshqa o'tkir buyumlar qanday yo'qotiladi?",
+    "options": [
+      "Qopqoq kiydirmasdan, maxsus teshilmaydigan idishga tashlanadi",
+      "Qayta qopqoq kiydirilib, oddiy idishga tashlanadi",
+      "Oddiy chiqindi qutisiga tashlanadi",
+      "Cho'ntakka solib olib ketiladi"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Qo'l gigiyenasi qachon bajariladi?",
+    "options": [
+      "Faqat smena oxirida",
+      "Faqat ovqatdan oldin",
+      "Faqat qo'lqop yechilganda",
+      "Bemor bilan aloqadan oldin va keyin, aseptik muolajadan oldin"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Tibbiy chiqindilar bilan qanday munosabatda bo'linadi?",
+    "options": [
+      "Hammasi bitta idishga tashlanadi",
+      "Turi bo'yicha ajratiladi, xavfsiz yig'iladi va topshiriladi",
+      "Oddiy axlatga qo'shiladi",
+      "Kanalizatsiyaga tashlanadi"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Tibbiy hujjatlarni yuritishda qaysi talab to'g'ri?",
+    "options": [
+      "Xatoni yashirish mumkin",
+      "Bajarilmagan muolajani bajarilgan deb yozish mumkin",
+      "Hujjatlar faqat haqiqatda bajarilgan ishlar asosida to'ldiriladi",
+      "Hujjatlar bir necha kundan keyin eslab to'ldiriladi"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Quyidagilardan qaysi biri bemor xavfsizligining asosiy tamoyili?",
+    "options": [
+      "Bemorni to'g'ri identifikatsiya qilish",
+      "Dori vositalarini ochiq saqlash",
+      "Xatolar haqida xabar bermaslik",
+      "Bemor maxfiyligini e'tiborsiz qoldirish"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Hamshira yuritishi mumkin bo'lgan hujjatlarga qaysilar kiradi?",
+    "options": [
+      "Faqat bosh shifokor buyruqlari",
+      "Faqat moliya hisoboti",
+      "Faqat ish haqi qaydlari",
+      "Kuzatuv varaqalari, dori va muolajalar bajarilganini qayd etish jurnallari, navbatchilikni topshirish-qabul qaydlari"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Bemorni boshqa muassasaga o'tkazishda qabul qiluvchi xodimga nimalar topshiriladi?",
+    "options": [
+      "Faqat bemor ismi",
+      "Tashxis, asosiy muammolar, allergiyalar, berilgan dorilar va davom etishi kerak bo'lgan muolajalar",
+      "Faqat palata raqami",
+      "Faqat ovqat menyusi"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Terapevtik bo'limdagi 68 yoshli bemor o'rnidan turganda boshi aylanib, rangi oqarsa, hamshira birinchi navbatda nima qiladi?",
+    "options": [
+      "Bemorni mustaqil yurgizadi",
+      "Bemorni yolg'iz qoldirib shifokorni chaqiradi",
+      "Bemorni yiqilishdan himoya qilib xavfsiz holatga keltiradi va yolg'iz qoldirmaydi",
+      "Hech narsa qilmay kutadi"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Bemorni shifoxonadan chiqarishdan oldin unga nimalar tushuntiriladi?",
+    "options": [
+      "Dori qabul qilish tartibi, parhez, faollik, yara parvarishi, nazorat ko'rigi va xavf belgilari",
+      "Faqat shifoxona narxi",
+      "Faqat yotoq raqami",
+      "Hech narsa tushuntirilmaydi"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Reanimatsiya va intensiv terapiya bo'limining asosiy mutaxassislari kimlar?",
+    "options": [
+      "Pediatr va bolalar hamshirasi",
+      "Urolog va hamshira",
+      "Fizioterapiya shifokori",
+      "Anesteziolog-reanimatolog va reanimatsiya hamshirasi"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "DSENMning asosiy vazifasi nima?",
+    "options": [
+      "Faqat davolash",
+      "Aholi salomatligini yashash muhiti, zararli omillar ta'siri va kasalliklar tarqalishi bilan bog'liq o'rganish hamda profilaktika choralarini ishlab chiqish",
+      "Faqat dori sotish",
+      "Faqat tug'ruq o'tkazish"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Taqdimotda DSENM nechta bo'limdan iborat deb ko'rsatilgan?",
+    "options": [
+      "5",
+      "7",
+      "9",
+      "12"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Epidemiologiya bo'limi qaysi darajalarda bo'ladi?",
+    "options": [
+      "Tuman, shahar va viloyat darajasida",
+      "Faqat respublika darajasida",
+      "Faqat qishloqlarda",
+      "Faqat bog'chalarda"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Epidemiologiya bo'limi yuqumli kasallik chiqqanda qancha vaqt ichida epidemiologik o'choqqa boradi?",
+    "options": [
+      "7 kun",
+      "1 oy",
+      "2 hafta",
+      "24/48 soat"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Epidemiologiya bo'limi epidemik o'choqda kasallanganlarni nima qiladi?",
+    "options": [
+      "Uyiga qaytaradi",
+      "Alohidalaydi (izolyatsiya qiladi)",
+      "Maktabga yuboradi",
+      "Kuzatmaydi"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Epidemiologiya bo'limi yuqumli kasalliklar bo'yicha qanday hisobotlar tayyorlaydi?",
+    "options": [
+      "Faqat kunlik",
+      "Faqat 5 yillik",
+      "Oylik va yillik",
+      "Faqat haftalik"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Mehnat gigiyenasi vrachining vazifasi nima?",
+    "options": [
+      "Ishchilar sog'lig'ini muhofaza qilish, tibbiy ko'riklardan o'tishini tashkil qilish va kasb kasalliklarini oldini olish",
+      "Oziq-ovqat bozorini nazorat qilish",
+      "Bolalar bog'chalarini nazorat qilish",
+      "Vaksinalarni saqlash"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Kommunal gigiyena vrachi nimalarni nazorat qiladi?",
+    "options": [
+      "Faqat ishchilar tibbiy ko'rigini",
+      "Faqat bolalar ovqatini",
+      "Faqat parazit tahlillarini",
+      "Tuproq, suv, havo namunalarini hamda dorixona, sartaroshxona, ovqatlanish shahobchalari va shifoxonalarni"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Ovqatlanish gigiyenasi vrachi nima uchun mas'ul?",
+    "options": [
+      "Vaksinalarni saqlash uchun",
+      "Oziq-ovqat mahsulotlarini ishlab chiqarish, saqlash, tahlil qilish va bozor ishi uchun",
+      "Kemiruvchilarga qarshi kurash uchun",
+      "Ishchilar tibbiy ko'rigi uchun"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Bolalar va o'smirlar gigiyenasi vrachi qayerlarda nazorat olib boradi?",
+    "options": [
+      "Faqat shifoxonalarda",
+      "Faqat dorixonalarda",
+      "MTM, maktab, kollej, texnikum va universitetlarda",
+      "Faqat sartaroshxonalarda"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "Jamoatchilik bilan ishlash vrachi nima qiladi?",
+    "options": [
+      "Joylarda profilaktik tadbirlar o'tkazadi",
+      "Bakteriologik tahlil qiladi",
+      "Parazit tahlillarini o'tkazadi",
+      "Vaksinalarni saqlaydi"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Sanitariya-gigiyena laboratoriyasida nimalar tekshiriladi?",
+    "options": [
+      "Faqat bemor qoni",
+      "Faqat parazit tahlillari",
+      "Faqat vaksinalar",
+      "Tuproq, suv va havo namunalari"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Bakteriologik laboratoriyada nimalar tekshiriladi?",
+    "options": [
+      "Faqat tuproq namunalari",
+      "Oziq-ovqat namunalari va bemorlardan olingan bakmateriallar",
+      "Faqat havo namunalari",
+      "Faqat suv o'tkazgich quvurlari"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Parazitologiya bo'limi nimani tekshiradi?",
+    "options": [
+      "Oziq-ovqat narxini",
+      "Havo harorati ni",
+      "Parazit tahlillarini",
+      "Vaksina seriyalarini"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  },
+  {
+    "text": "O'ta xavfli infeksiyalar bo'limi qaysi kasalliklarning oldini olishga qaratilgan?",
+    "options": [
+      "Vabo, o'lat, brutsellyoz, kuydirgi, tulyaremiya va boshqalar",
+      "Gripp va ORVI",
+      "Qizamiq va qizilcha",
+      "Karies va gingivit"
+    ],
+    "correct_option_ids": [
+      0
+    ]
+  },
+  {
+    "text": "Vaksinalarni saqlash bo'limida vaksinalar qanday saqlanadi?",
+    "options": [
+      "Xona haroratida",
+      "Quyosh nurida",
+      "Muzlatkichsiz, ochiq joyda",
+      "Sovuq zanjir qoidasiga ko'ra"
+    ],
+    "correct_option_ids": [
+      3
+    ]
+  },
+  {
+    "text": "Vaksinalarni saqlash bo'limi oilaviy poliklinikalardan vaksinatsiya hisobotini qanchalik tez-tez oladi?",
+    "options": [
+      "Har kuni",
+      "Har oy",
+      "Har 5 yilda",
+      "Hech qachon"
+    ],
+    "correct_option_ids": [
+      1
+    ]
+  },
+  {
+    "text": "Deratizatsiya qaysi ishga qarshi qaratilgan?",
+    "options": [
+      "Hasharotlarga qarshi",
+      "Bakteriyalarga qarshi",
+      "Kemiruvchilarga qarshi",
+      "Viruslarga qarshi"
+    ],
+    "correct_option_ids": [
+      2
+    ]
+  }
+]
