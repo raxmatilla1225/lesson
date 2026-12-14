@@ -125,6 +125,21 @@ def poll_option_text(value: str) -> str:
     """Keep source options within Telegram's 100-character poll limit."""
     return value if len(value) <= 100 else value[:97].rstrip() + "..."
 
+def shuffle_question(question: Question) -> Question:
+    indexes = list(range(len(question.options)))
+    random.shuffle(indexes)
+
+    return Question(
+        text=question.text,
+        options=[question.options[i] for i in indexes],
+        correct_option_ids=tuple(
+            new_index
+            for new_index, old_index in enumerate(indexes)
+            if old_index in question.correct_option_ids
+        ),
+        explanation=question.explanation,
+    )
+
 
 def answer_feedback(question: Question, selected_ids: tuple[int, ...]) -> str:
     selected = set(selected_ids)
@@ -256,7 +271,10 @@ async def topic_handler(callback: CallbackQuery, bot: Bot) -> None:
         await callback.answer("Noma'lum mavzu", show_alert=True)
         return
 
-    questions = loaded_questions[topic_key].copy()
+    questions = [
+        shuffle_question(question)
+        for question in loaded_questions[topic_key]
+    ]
     random.shuffle(questions)
     if not questions:
         await callback.answer("Bu mavzuda hozircha savollar yo'q", show_alert=True)
