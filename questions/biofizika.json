@@ -1,0 +1,663 @@
+
+[
+  {
+    "text": "Suyuqliklarning qovushqoqlik koeffitsienti SI sistemasida qaysi birlikda o'lchanadi?",
+    "options": ["Pa·s (Paskal·sekund)", "ml", "metr", "m/metr"],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Qon qanday suyuqliklar turiga kiradi?",
+    "options": [
+      "No-Nyuton suyuqlik (uning qovushqoqligi oqim tezligi gradienti va gematokritga bog'liq)",
+      "Qovushqoqligi o'zgarmas Nyuton suyuqligi",
+      "Ideal suyuqlik",
+      "Gazsimon suyuqlik"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Qon tomirlarida turbulent oqim paydo bo'lishi qanday klinik belgiga olib keladi?",
+    "options": [
+      "Qon tomir shovqinlari (masalan, Korotkov tonlari) eshitilishiga",
+      "Qon bosimining nolga tushishiga",
+      "Tana haroratining keskin pasayishiga",
+      "Eritrotsitlarning mutlaqo to'xtashiga"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Puls to'lqinining tomirlar bo'ylab tarqalish tezligi nimaga bog'liq?",
+    "options": [
+      "Tomir devorining elastikligiga, devor qalinligiga va qon zichligiga",
+      "Faqat yurak qisqarishlari soniga",
+      "Nafas olish chuqurligiga",
+      "Qonning rangiga"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Qon bosimini Korotkov usuli bilan o'lchash qaysi fizik hodisaga asoslangan?",
+    "options": [
+      "Arteriyani manjeta bilan siqish natijasida laminar oqimning turbulent oqimga o'tishi va tovush paydo bo'lishiga",
+      "Rentgen nurlarining yutilishiga",
+      "Qonning elektr o'tkazuvchanligiga",
+      "Ultratovushning Doppler effektiga"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "O'pka alveolalarida sirt taranglik kuchini kamaytirib, ularning yopishib qolishiga to'sqinlik qiluvchi modda nima?",
+    "options": ["Surfaktant", "Albumin", "Fibrinogen", "Gemoglobin"],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Tovushning balandligi (toni) qaysi fizik kattalik bilan belgilanadi?",
+    "options": [
+      "Tebranish chastotasi bilan",
+      "Muhit zichligi bilan",
+      "To'lqin fazasi bilan",
+      "Tebranish amplitudasi bilan"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Tibbiyotda ultratovush diagnostikasi (UZI) qaysi fizik hodisaga asoslangan?",
+    "options": [
+      "Ultratovush to'lqinlarining turli akustik qarshilikka ega to'qimalar chegarasidan qaytishi (exolokatsiya) ga",
+      "Rentgen nurlarining ionlashtiruvchi ta'siriga",
+      "Magnit rezonans hodisasiga",
+      "Yorug'likning sinishiga"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Ultratovush to'lqinlarini Dopler tekshiruvida asosan qaysi organlar tekshiriladi?",
+    "options": [
+      "Qon aylanish tizimi",
+      "Nerv tizimi",
+      "Jinsiy bezlar",
+      "Xoll effekti"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Reografiya usuli nimani o'rganishga asoslangan?",
+    "options": [
+      "Qon bilan to'lish darajasiga qarab a'zo va to'qimalar elektr impedansining o'zgarishini",
+      "Yurakning biotoklarini",
+      "Ko'z to'r pardasining yorug'lik sezgirligini",
+      "Miya hujayralarining magnit maydonini"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Elektrokardiografiya (EKG) nimani qayd etadi?",
+    "options": [
+      "Yurak mushaklarining qo'zg'alishi natijasida yuzaga keladigan potensiallar farqini",
+      "Yurak klapanlarining mexanik tovushlarini",
+      "Qonning tomirlardagi bosimini",
+      "Bosh miya neyronlarining faolligini"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "EKG dagi Q, R, S tishchalar kompleksi yurakning qaysi jarayonini aks ettiradi?",
+    "options": [
+      "Qorinchalar miokardining depolyarizatsiyasini (qo'zg'alishini)",
+      "Bo'lmachalarning depolyarizatsiyasini",
+      "Qorinchalarning repolyarizatsiyasini",
+      "Yurakning umumiy pauzasini"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Darsonvalizatsiyada fizioterapiya usulida qanday tok qo'llaniladi?",
+    "options": [
+      "Yuqori kuchlanishli, kichik kuchli va yuqori chastotali impulsli o'zgaruvchan tok",
+      "Past kuchlanishli o'zgarmas tok",
+      "Ultrabinafsha nurlanish",
+      "Doimiy magnit maydon"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "UVC (O'ta yuqori chastotali) terapiyada to'qimalarning qizishi qaysi fizik jarayonga asoslangan?",
+    "options": [
+      "Dielektrik yo'qotishlar va ionlar o'tkazuvchanligi hisobiga elektromagnit maydon energiyasining issiqlikka aylanishiga",
+      "Radioaktiv parchalanishga",
+      "Mexanik ishqalanishga",
+      "Kimyoviy yonish reaksiyasiga"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Ko'zning optik sistemasida yorug'lik nurlarini eng kuchli sindiruvchi muhit qaysi?",
+    "options": [
+      "Shox parda (muguz parda)",
+      "Ko'z yoshi suyuqligi",
+      "Gavhar",
+      "Shishasimon tana"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Sog'lom odam ko'zining umumiy sindirish kuchi (optik kuchi) taxminan necha Dptr ga teng?",
+    "options": ["58-60 Dptr", "1.0 Dptr", "10-15 Dptr", "5-8 Dptr"],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Yaqindan ko'rish (miopiya) nuqsonida tasvir qayerda hosil bo'ladi va u qanday linza bilan tuzatiladi?",
+    "options": [
+      "To'r pardadan oldinda hosil bo'ladi; sochuvchi (botiq) linza bilan tuzatiladi(-)",
+      "Ko'ruv nervida hosil bo'ladi; prizma bilan tuzatiladi",
+      "To'r pardadan orqada hosil bo'ladi; yig'uvchi (qavariq) linza bilan tuzatiladi(+)",
+      "To'r parda ustida hosil bo'ladi; silindrik linza bilan tuzatiladi(=+)"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Uzoqdan ko'rish (gipermetropiya) nuqsoni qanday linzali ko'zoynak yordamida korreksiya qilinadi?",
+    "options": [
+      "Yig'uvchi (qavariq) linza yordamida(+)",
+      "Yorug'lik filtri yordamida",
+      "Yassi shisha yordamida",
+      "Sochuvchi (botiq) linza yordamida(-)"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Astigmatizm ko'z nuqsonining asosiy sababi nima?",
+    "options": [
+      "Shox parda yoki gavhar egrilik radiusining turli meridianlarda turlicha bo'lishi",
+      "Ko'z ichki bosimining ortishi",
+      "To'r pardada tayoqchasimon hujayralar yo'qligi",
+      "Gavharning xiralashishi"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Ko'z to'r pardasidagi tayoqchasimon retseptorlar qanday vazifani bajaradi?",
+    "options": [
+      "G'ira-shira (qorong'i) yorug'likda ko'rishni ta'minlaydi, rangni ajratmaydi",
+      "Ko'z ichki bosimini boshqaradi",
+      "Gavhar egriligini o'zgartiradi",
+      "Yorug' kunda ranglarni aniq ajratishni ta'minlaydi"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Lazer nurlanishining oddiy yorug'lik manbalaridan asosiy farqi nimada?",
+    "options": [
+      "Kogerentligi, monoxromatikligi, yuqori yo'nalganligi va energiya zichligining kattaligi",
+      "To'lqin uzunligining uzluksiz o'zgarib turishi",
+      "Faqat infraqizil diapazonda bo'lishi",
+      "Barcha yo'nalishlarga bir xilda tarqalishi"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Termometr tibbiyotda va farmatsiyada nima uchun qo'llaniladi?",
+    "options": [
+      "Tana haroratini o'lchash uchun",
+      "Suyuqlikning sirt tarangligini o'lchash uchun",
+      "Qonning ivish vaqtini aniqlash uchun",
+      "Optik faol moddalar (masalan, qand, oqsil) eritmalarining konsentratsiyasini qutblanish tekisligining burilish burchagi orqali aniqlash uchun"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Rentgen nurlari qanday tabiatga ega?",
+    "options": [
+      "To'lqin uzunligi juda qisqa (10⁻⁸ m dan 10⁻¹² m gacha) bo'lgan elektromagnit to'lqinlar",
+      "Yuqori chastotali mexanik tebranishlar",
+      "Musbat zaryadlangan geliy yadrolari oqimi",
+      "Tez harakatlanuvchi neytronlar oqimi"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Rentgen diagnostikasida suyak to'qimasining yumshoq to'qimalarga nisbatan aniqroq ko'rinishining sababi nima?",
+    "options": [
+      "Suyak tarkibida kalsiy (Ca) ko'pligi va zichligi yuqoriligi sababli rentgen nurlarini kuchliroq yutishi",
+      "Rentgen nurlarining suyakdan umuman o'tmasligi",
+      "Suyakda suv miqdorining ko'pligi",
+      "Suyak to'qimasining o'zidan yorug'lik chiqarishi"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Kompyuter tomografiyasi (KT) qaysi fizik nurlanishga asoslangan?",
+    "options": [
+      "Rentgen nurlanishining turli burchaklardan o'tishi va kompyuterda qayta ishlanishiga",
+      "Doimiy magnit maydoni va radioto'lqinlarga",
+      "Infraqizil nurlanishga",
+      "Ultratovush to'lqinlariga"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Magnit-rezonans tomografiya (MRT) qaysi atom yadrolarining magnit xususiyatlariga asoslanib tushiradi?",
+    "options": [
+      "Vodorod (¹H) protonlarining magnit maydonda rezonans yutilishiga",
+      "Uglerod (¹⁴C) izotopining radioaktivligiga",
+      "Temir (Fe) ionlarining elektr o'tkazuvchanligiga",
+      "Kalsiy (Ca) atomlarining parchalanishiga"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Ionlashtiruvchi nurlanishning yutilgan dozasi SI sistemasida qaysi birlikda o'lchanadi?",
+    "options": ["Grey (Gr)", "sekund", "m/s", "minut"],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Radioaktiv manbaning aktivligi SI sistemasida qaysi birlikda o'lchanadi?",
+    "options": [
+      "Bekkerel (Bk = 1 parchalanish/sekund)",
+      "Grey (Gr)",
+      "Zivert (Zv)",
+      "Paskal (Pa)"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Sog'lom odamda sistolik bosim:",
+    "options": [
+      "120-140 mm sim. ust.",
+      "100-110 mm sim. ust.",
+      "70-80 mm sim. ust.",
+      "90-95 mm sim. ust."
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Sog'lom odamda diastolik bosim:",
+    "options": [
+      "70-80 mm sim. ust.",
+      "100-120 mm sim. ust.",
+      "140-130 mm sim. ust.",
+      "50-60 mm sim. ust."
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Umumiy bilirubinning SI sistemasidagi o'lchov birliklarini aniqlang:",
+    "options": ["mkmol/l", "g/l", "s / m²", "s / sm"],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Bir minutda yurakdan necha ml qon chiqadi?",
+    "options": ["4900 ml", "5000 ml", "6000 ml", "4000 ml"],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Tebranma harakat davriyligini xarakterlovchi kattalik ..... deyiladi:",
+    "options": [
+      "tebranish davri",
+      "to'lqin davri",
+      "tovush davri",
+      "shovqin davri"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Nyuton suyuqliklariga quyidagilar kiradi:",
+    "options": [
+      "suv, siydik, qon zardobi",
+      "yog', benzin, spirt",
+      "etil spirti, kerosin",
+      "qon, yog', simob"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Sog'lom odamning yuragi o'rtacha ...... marta (1 minutda) qisqaradi:",
+    "options": ["70-85", "80-90", "100", "65"],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Tebranish davri nimalarda ifodalanadi?",
+    "options": [
+      "Sekundlarda",
+      "Soatlarda",
+      "Minutlarda",
+      "Millisekundlarda"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Insonda tovush sezgisini uyg'atuvchi mexanik to'lqinlar ...... deyiladi:",
+    "options": [
+      "Tovush to'lqinlari",
+      "Shovqin",
+      "Tonlar",
+      "Garmonik to'lqinlar"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Tovushlar shakli va xarakteriga qarab quyidagilarga ajratiladi:",
+    "options": [
+      "Tonlar, shovqinlar, tovush zarblari",
+      "Tovush to'lqinlari",
+      "Garmonik to'lqinlar",
+      "Tembr, intensivlik"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Antropometrik o'lchov birliklariga qanday o'lchovlar kiritiladi?",
+    "options": [
+      "Tana vaznini va ko'krak qafasi aylanasini o'lchash (B, C)",
+      "Faqat tana vaznini o'lchash",
+      "Faqat ko'krak qafasi aylanasini o'lchash",
+      "Qon bosimini o'lchash"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Tibbiy biofizika qanday nazariy tushunchalarni o'z ichiga oladi:",
+    "options": [
+      "barcha javoblar",
+      "tuz-suv muvozanatini boshqarish",
+      "shish, nefrit",
+      "yallig'lanish"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Metrologiya qanday fan?",
+    "options": [
+      "o'lchashlarning umumiy nazariyasi haqidagi fan",
+      "fizik nazariyalar haqidagi fan",
+      "kimyoviy nazariyalar haqidagi fan",
+      "ob-havoni o'rganuvchi fan"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Tibbiy (tarozi) o'lchash vositalari asosan necha guruhga bo'linadi?",
+    "options": [
+      "2 guruh",
+      "3 guruh",
+      "5 guruh",
+      "7 guruh"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Xalqaro kelishuvlar asosida belgilanadigan birliklar:",
+    "options": [
+      "SI birliklar",
+      "ehtimoliy birliklar",
+      "sanoq birliklar",
+      "hosilaviy birliklar"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Fizik kattaliklarning Xalqaro birliklar sistemasi (SI) nechanchi yili qabul qilingan?",
+    "options": ["1960", "1965", "1945", "1950"],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Deformatsiya deb ........ aytiladi:",
+    "options": [
+      "Jismlarning biror kuch ta'sirida shaklini va hajmini o'zgartirishiga",
+      "Kuch ta'sirida jism massasining o'zgarishiga",
+      "Temperatura ta'sirida jism shaklining o'zgarishiga",
+      "Temperatura ta'sirida jism massasining o'zgarishiga"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Elektrokardiografiya:",
+    "options": [
+      "Yurak biotoklarini yozib olish usuli",
+      "Miya elektrik aktivligini yozib olish usuli",
+      "Mushaklar biopotensiallarini yozib olish usuli",
+      "Ko'zning elektrik signallarini yozib olish usuli"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Dori moddalarini o'zgarmas tok yordamida teri yoki shilliq pardalar orqali organizmga yuborilishi:",
+    "options": [
+      "Dori elektroforezi",
+      "Dozalash",
+      "Elektroforez",
+      "Dozalash, dori elektroforezi"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Inson qulog'i qaysi chastotali tovushlarni sezadi?",
+    "options": [
+      "16 Gts dan 20000 Gts gacha",
+      "15 Gts dan 18 000 Gts gacha",
+      "10 Gts dan 25 000 Gts gacha",
+      "30000 Gts dan 40 000 Gts gacha"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Vaqt o'tishi bilan qaytarilmaydigan murakkab tovushlar ...... deyiladi:",
+    "options": [
+      "Shovqin",
+      "Tovush",
+      "Intensivlik",
+      "Chastota"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Tovush yordamida diagnostika qilish usullariga quyidagilar kiradi:",
+    "options": [
+      "Auskultatsiya, fonokardiografiya, perkussiya",
+      "Rentgen, EKG, tomografiya",
+      "EXO, lazer",
+      "Audiometriya, rentgen"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Tovush zarbi bu:",
+    "options": [
+      "tovushning qisqa muddatli ta'siridir",
+      "Aks-sado",
+      "Shovqin",
+      "tovushning uzoq muddatli ta'siridir"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Ultratovush bilan davolash uchun qanday markali davolash apparatlaridan foydalaniladi?",
+    "options": [
+      "UTP-1, UTP-5M",
+      "UTP-1, UTP-Skrining, UT-dopler, UZT-vaginal",
+      "UTP-10, UTP-3M, UT-5, UZT-101",
+      "UTP-110, UTP-3M, UT-5, UZT-101"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Xalqaro birliklar sistemasi (SI) ko'rsatilgan qatorni ko'rsating:",
+    "options": [
+      "Metr, kilogramm, sekund, mkmol, amper, mmol, mol",
+      "Gerts, Nyuton, Paskal",
+      "Joul, Vatt, Kulon",
+      "Volt, Farad, Om"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Tibbiyotda ishlatiladigan texnik qurilmalar umumiy holda nima deb ataladi?",
+    "options": [
+      "Tibbiy texnika",
+      "Tibbiy apparat",
+      "Tibbiy metrologiya",
+      "O'lchov birliklari"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Bevosita o'lchov metodlari orqali o'lchanadigan kattaliklar:",
+    "options": [
+      "Uzunlik, massa, temperatura",
+      "Konsentratsiyani o'lchash",
+      "Zichlikni o'lchash",
+      "Bosimni o'lchash"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Bemorlarning kasalliklarini aniqlash va davolash maqsadida ishlatiladigan texnik qurilmalar:",
+    "options": [
+      "Tibbiy asbob",
+      "O'lchov birliklari",
+      "Tibbiy metrologiya",
+      "Tibbiy tahlillar"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Antropometriya:",
+    "options": [
+      "Odamning jismoniy rivojlanganligini tanasini va uning qismlarini o'lchash yo'li bilan aniqlashdir",
+      "Odamning jismoniy rivojlanmaganligini tanasini va uning qismlarini kuzatish yo'li bilan aniqlashdir",
+      "Odamning jismoniy rivojlanganligini texnik asboblarda kuzatish",
+      "Tana qismlarini bioximik analiz qilish yo'li bilan aniqlash"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Audiometriya tekshiruvi nima maqsadda o'tkaziladi?",
+    "options": [
+      "Eshitish o'tkirligini va eshitish bo'sag'asini aniqlash uchun",
+      "Ko'z ichki bosimini o'lchash uchun",
+      "O'pkaning tiriklik sig'imini aniqlash uchun",
+      "Qonning ivish tezligini tekshirish uchun"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Aka-sado orqali 20 000 Gts (20 kGts) dan yuqori chastotali mexanik tebranishlar nima deb ataladi?",
+    "options": [
+      "Ultratovush",
+      "Infratovush",
+      "Eshitiladigan tovush",
+      "Rentgen nurlanishi"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "16 Gts dan past chastotali mexanik tebranishlar (infratovush) odam organizmiga qanday salbiy ta'sir ko'rsatishi mumkin?",
+    "options": [
+      "Ichki a'zolar bilan rezonansga kirishib, bosh aylanishi, vahima va og'riq chaqiradi",
+      "Teri kuyishiga va ko'z gavharining xiralashishiga olib keladi",
+      "Suyak to'qimasini radioaktiv nurlantiradi",
+      "Qon tarkibida shakar miqdorini keskin oshiradi"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Elektroensefalografiya (EEG) usuli nimani qayd etadi?",
+    "options": [
+      "Bosh miya neyronlarining summativ bioelektrik faolligini",
+      "Skelet mushaklarining qisqarish kuchini",
+      "Yurak klapanlarining yopilish tovushlarini",
+      "Ko'z to'r pardasining qon bilan ta'minlanishini"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Elektromiografiya (EMG) qaysi tizim funksional holatini baholash uchun ishlatiladi?",
+    "options": [
+      "Skelet mushaklari va periferik nervlarning bioelektrik faolligini",
+      "Oshqozon-ichak traktining kislotaliligini",
+      "Buyraklarning filtratsiya tezligini",
+      "Qalqonsimon bez gormonlari miqdorini"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Defibrillyator apparati tibbiyotda nima maqsadda qo'llaniladi?",
+    "options": [
+      "Qorinchalar fibrillyatsiyasini bartaraf etish va yurakning normal ritmini tiklash uchun",
+      "Qon bosimini avtomatik o'lchash uchun",
+      "Nafas olish yo'llarini sun'iy shamollatish uchun",
+      "Buyrak toshlarini maydalash uchun"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Ko'zning turli masofadagi buyumlarni aniq ko'rishga moslashish qobiliyati nima deb ataladi?",
+    "options": [
+      "Akkomodatsiya",
+      "Adaptatsiya",
+      "Astigmatizm",
+      "Refraksiya"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Yosh o'tishi bilan ko'z gavharining elastikligi kamayishi natijasida yaqindan ko'rishning yomonlashuvi nima deyiladi?",
+    "options": [
+      "Presbiopiya (qarilik uzoqdan ko'rishi)",
+      "Miopiya",
+      "Daltonizm",
+      "Katarakta"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Endoskopiya (gastroskopiya, bronxoskopiya) asboblarining ishlashi qaysi optik hodisaga asoslangan?",
+    "options": [
+      "Optik tolalarda yorug'likning to'la ichki qaytish hodisasiga",
+      "Yorug'likning dispersiyasiga",
+      "Rentgen nurlarining difraksiyasiga",
+      "Ultratovushning sinishiga"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Infraqizil nurlanish (IQ) asosida ishlaydigan termografiya (teplovizor) usuli nimani aniqlaydi?",
+    "options": [
+      "Tana yuzasidagi harorat taqsimotini (yallig'lanish yoki qon aylanishi buzilgan o'choqlarni)",
+      "Suyak sinishlarini",
+      "Qon guruhini",
+      "O'pka alveolalaridagi bosimni"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Ultrabinafsha (UB) nurlarning inson organizmiga foydali biologik ta'siri nimadan iborat?",
+    "options": [
+      "Terida D vitamini sintezini faollashtiradi va bakteritsid ta'sir ko'rsatadi",
+      "To'qimalarni chuqur qizdiradi",
+      "Rentgen tasvirini hosil qiladi",
+      "Yurak urishini sekinlashtiradi"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Ionlashtiruvchi nurlanishning tirik organizmga ko'rsatadigan biologik ta'sir darajasini hisobga oluvchi ekvivalent doza SI sistemasida qaysi birlikda o'lchanadi?",
+    "options": [
+      "Zivert (Zv)",
+      "Bekkerel (Bk)",
+      "Kulon (Kl)",
+      "Vatt (Vt)"
+    ],
+    "correct_option_ids": [0]
+  },
+  {
+    "text": "Termodinamikaning birinchi qonuni tirik organizmlarga nisbatan nimani anglatadi?",
+    "options": [
+      "Organizm bajaradigan ish va ajratadigan issiqlik faqat oziq moddalar kimyoviy energiyasi hisobiga amalga oshadi",
+      "Tirik organizmda energiya yo'qdan bor bo'lishi mumkin",
+      "Organizm harorati tashqi muhitga mutlaqo bog'liq emas",
+      "Moddalar almashinuvi energiya sarfisiz kechadi"
+    ],
+    "correct_option_ids": [0]
+  }
+]

@@ -36,6 +36,7 @@ TOPICS = {
     "terapiya": ("Terapiya testlari", "terapiya.json"),
     "gistologiya": ("Gistologiya", "gistologiya.json"),
     "jsst": ("JSST", "jsst.json"),
+    "biofizika": ("Biofizika", "biofizika.json"),
 }
 
 
@@ -115,7 +116,8 @@ def menu_text() -> str:
         "Test mavzusini tanlang:\n\n"
         "1. Terapiya testlari\n"
         "2. Gistologiya\n"
-        "3. JSST"
+        "3. JSST\n"
+        "4. Biofizika"
     )
 
 
